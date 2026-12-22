@@ -1,0 +1,17 @@
+# HASP 2016 (5th HASP), held with ISCA 2016
+# source: https://dblp.org/db/conf/isca/hasp2016.html; https://dblp.org/db/conf/isca/ (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Ruby B. Lee {Ruby B. Lee Dblpihxehag} [organizer]; Weidong Shi {Weidong Shi Dblpdfxhd} [organizer]; Jakub Szefer {Jakub Szefer Dblpggxichh} [organizer]
+@session Papers | 
+Using Scan Side Channel for Detecting IP Theft | Leonid Azriel {Leonid Azriel Dblpbgexaifi}; Ran Ginosar {Ran Ginosar Dblpjcxefj}; Shay Gueron {Shay Gueron Dblpdixbbdf}; Avi Mendelson {Avi Mendelson Dblpabxbdjh}
+Can Data-Only Exploits be Detected at Runtime Using Hardware Events?: A Case Study of the Heartbleed Vulnerability | Gildo Torres {Gildo Torres Dblpbdjxdjca}; Chen Liu {Chen Liu Dblpbaxcgdjyb}
+SoK: A Study of Using Hardware-assisted Isolated Execution Environments for Security | Fengwei Zhang {Fengwei Zhang Dblpcaxbbcecyb}; Hongwei Zhang {Hongwei Zhang Dblpchxfjdfyb}
+SIMD Instruction Set Extensions for Keccak with Applications to SHA-3, Keyak and Ketje | Hemendra K. Rawat {Hemendra K. Rawat Dblpbiexjici}; Patrick Schaumont {Patrick Schaumont Dblpdjxbcgj}
+Architectural Supports to Protect OS Kernels from Code-Injection Attacks | Hyungon Moon {Hyungon Moon Dblpbbjxhgia}; Jinyong Lee {Jinyong Lee Dblpgdxjgah}; Dongil Hwang {Dongil Hwang Dblpbgdxigeb}; Seonhwa Jung {Seonhwa Jung Dblpbiexjiii}; Jiwon Seo {Jiwon Seo Dblpchxccj}; Yunheung Paek {Yunheung Paek Dblpgfxdhfb}
+A Formal Security Analysis of Even-Odd Sequential Prefetching in Profiled Cache-Timing Attacks | Sarani Bhattacharya {Sarani Bhattacharya Dblpbdaxdcdg}; Chester Rebeiro {Chester Rebeiro Dblpdhxebcj}; Debdeep Mukhopadhyay {Debdeep Mukhopadhyay Dblpifxdahj}
+Template Attacks with Partial Profiles and Dirichlet Priors: Application to Timing Attacks | Eloi de Chérisey {Eloi de Chérisey Dblpbiexjifa}; Sylvain Guilley {Sylvain Guilley Dblpigxcdjg}; Olivier Rioul {Olivier Rioul Dblpecxfghd}; Darshana Jayasinghe {Darshana Jayasinghe Dblpbedxhfad}
+FAME: Fault-attack Aware Microprocessor Extensions for Hardware Fault Detection and Software Fault Response | Bilgiday Yuce {Bilgiday Yuce Dblpbdbxfbdc}; Nahid Farhady Ghalaty {Nahid Farhady Ghalaty Dblphdxbaadc}; Chinmay Deshpande {Chinmay Deshpande Dblpbiexjifb}; Conor Patrick {Conor Patrick Dblpbiexjiee}; Leyla Nazhandali {Leyla Nazhandali Dblpfgxidi}; Patrick Schaumont {Patrick Schaumont Dblpdjxbcgj}
+Implicit Sensor-based Authentication of Smartphone Users with Smartwatch | Wei-Han Lee {Wei-Han Lee Dblpbgixcegj}; Ruby B. Lee {Ruby B. Lee Dblpihxehag}
+Intel® Software Guard Extensions (Intel® SGX) Support for Dynamic Memory Management Inside an Enclave | Frank McKeen {Frank McKeen Dblpbfbxhfdd}; Ilya Alexandrovich {Ilya Alexandrovich Dblpbfbxhfbc}; Ittai Anati {Ittai Anati Dblpbiexjifc}; Dror Caspi {Dror Caspi Dblpbgfxcdgg}; Simon Johnson {Simon Johnson Dblpbexc}; Rebekah Leslie-Hurd {Rebekah Leslie-Hurd Dblpbgfxcdgj}; Carlos V. Rozas {Carlos V. Rozas Dblpfaxjahj}
+Intel® Software Guard Extensions (Intel® SGX) Software Support for Dynamic Memory Allocation inside an Enclave | Bin Cedric Xing {Bin Cedric Xing Dblpbiexjigb}; Mark Shanahan {Mark Shanahan Dblpbiexjieb}; Rebekah Leslie-Hurd {Rebekah Leslie-Hurd Dblpbgfxcdgj}

@@ -1,0 +1,14 @@
+# HASP 2020 (9th HASP), held with MICRO 2020
+# source: https://dblp.org/db/conf/micro/hasp2020.html; https://dblp.org/db/conf/micro/ (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Jakub Szefer {Jakub Szefer Dblpggxichh} [organizer]; Weidong Shi {Weidong Shi Dblpdfxhd} [organizer]; Ruby B. Lee {Ruby B. Lee Dblpihxehag} [organizer]
+@session Papers | 
+Implementing the Draft RISC-V Scalar Cryptography Extensions | Ben Marshall {Ben Marshall Dblpccaxbbhc}; Daniel Page {Daniel Page Dblppxdanpage}; Thinh Hung Pham {Thinh Hung Pham Dblpcchxcbij}
+Analysis and Hardware Optimization of Lattice Post-Quantum Cryptography Workloads | Sandhya Koteshwara {Sandhya Koteshwara Dblpbhixceag}; Manoj Kumar {Manoj Kumar Dblpfixbahgyg}; Pratap Pattnaik {Pratap Pattnaik Dblpehxgcfi}
+Uncovering Hidden Instructions in Armv8-A Implementations | Fredrik Strupe {Fredrik Strupe Dblpdaexfgef}; Rakesh Kumar {Rakesh Kumar Dblpjixedhbyd}
+Applying the Principle of Least Privilege to System Management Interrupt Handlers with the Intel SMI Transfer Monitor | Brian Delgado {Brian Delgado Dblpbeaxcdgf}; Tejaswini Vibhute {Tejaswini Vibhute Dblpcehxhdfg}; Karen L. Karavanic {Karen L. Karavanic Dblpfhxbjeb}
+FPGA Bitstream Modification with Interconnect in Mind | Michail Moraitis {Michail Moraitis Dblpcfgxjcci}; Elena Dubrova {Elena Dubrova Dblpiexfifg}
+Position Paper: Consider Hardware-enhanced Defenses for Rootkit Attacks | Guangyuan Hu {Guangyuan Hu Dblpbdfxbefa}; Tianwei Zhang {Tianwei Zhang Dblphhxhjacye}; Ruby B. Lee {Ruby B. Lee Dblpihxehag}
+Position Paper: Defending Direct Memory Access with CHERI Capabilities | A. Theodore Markettos {A. Theodore Markettos Dblpcaxeefi}; John Baldwin {John Baldwin Dblphexdhea}; Ruslan Bukin {Ruslan Bukin Dblpdaexgddh}; Peter G. Neumann {Peter G. Neumann Dblpnxpetergneumann}; Simon W. Moore {Simon W. Moore Dblpmxsimonwmoore}; Robert N. M. Watson {Robert N. M. Watson Dblphaxcbbi}
+SoK: Opportunities for Software-Hardware-Security Codesign for Next Generation Secure Computing | Deeksha Dangwal {Deeksha Dangwal Dblpcagxjagi}; Meghan Cowan {Meghan Cowan Dblpcacxbghf}; Armin Alaghi {Armin Alaghi Dblpddxbji}; Vincent T. Lee {Vincent T. Lee Dblphgxbbach}; Brandon Reagen {Brandon Reagen Dblpbdfxicad}; Caroline Trippel {Caroline Trippel Dblpbgcxjjjj}

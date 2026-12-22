@@ -1,0 +1,16 @@
+# HASP 2015 (4th HASP), held with ISCA 2015
+# source: https://dblp.org/db/conf/isca/hasp2015.html; https://dblp.org/db/conf/isca/ (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Ruby B. Lee {Ruby B. Lee Dblpihxehag} [organizer]; Weidong Shi {Weidong Shi Dblpdfxhd} [organizer]
+@session Papers | 
+Side-channel analysis of MAC-Keccak hardware implementations | Pei Luo {Pei Luo Dblpbfxhgfh}; Yunsi Fei {Yunsi Fei Dblpghxfggh}; Xin Fang {Xin Fang Dblpafxbichyb}; A. Adam Ding {A. Adam Ding Dblpfaxdaca}; David R. Kaeli {David R. Kaeli Dblpkxdavidrkaeli}; Miriam Leeser {Miriam Leeser Dblplxmiriamleeser}
+Support vector regression: exploiting machine learning techniques for leakage modeling | Dirmanto Jap {Dirmanto Jap Dblpbgdxigch}; Marc Stöttinger {Marc Stöttinger Dblpggxhjbd}; Shivam Bhasin {Shivam Bhasin Dblpjexhidh}
+Towards a practical solution to detect code reuse attacks on ARM mobile devices | Yongje Lee {Yongje Lee Dblphcxgdec}; Ingoo Heo {Ingoo Heo Dblpccxbbbba}; Dongil Hwang {Dongil Hwang Dblpbgdxigeb}; Kyungmin Kim {Kyungmin Kim Dblphcxegde}; Yunheung Paek {Yunheung Paek Dblpgfxdhfb}
+Can randomized mapping secure instruction caches from side-channel attacks? | Fangfei Liu {Fangfei Liu Dblpbfbxhfda}; Hao Wu {Hao Wu Dblphcxecfa}; Ruby B. Lee {Ruby B. Lee Dblpihxehag}
+Covert channels through branch predictors: a feasibility study | Dmitry Evtyushkin {Dmitry Evtyushkin Dblpbhxbabah}; Dmitry V. Ponomarev {Dmitry Ponomarev Dblppxdmitryvponomarev}; Nael B. Abu-Ghazaleh {Nael B. Abu-Ghazaleh Dblpigxcgfe}
+Exploring the performance implications of memory safety primitives in many-core processors executing multi-threaded workloads | Masab Ahmad {Masab Ahmad Dblpbejxehjj}; Syed Kamran Haider {Syed Kamran Haider Dblpbfgxaefb}; Farrukh Hijaz {Farrukh Hijaz Dblpigxbafae}; Marten van Dijk {Marten van Dijk Dblpdcxbdjj}; Omer Khan {Omer Khan Dblpbaxfaaf}
+Exploiting small leakages in masks to turn a second-order attack into a first-order attack | Alexander DeTrano {Alexander DeTrano Dblpbgdxigbj}; Sylvain Guilley {Sylvain Guilley Dblpigxcdjg}; Xiaofei Guo {Xiaofei Guo Dblpfexbabbj}; Naghmeh Karimi {Naghmeh Karimi Dblpghxehb}; Ramesh Karri {Ramesh Karri Dblpcgxbfij}
+Hardware overhead analysis of programmability in ARX crypto processing | Mohamed El-Hadedy {Mohamed El-Hadedy Dblpadxhjeh}; Kevin Skadron {Kevin Skadron Dblpsxkevinskadron}
+Predicting program phases and defending against side-channel attacks using hardware performance counters | Junaid Nomani {Junaid Nomani Dblpbdaxhhcj}; Jakub Szefer {Jakub Szefer Dblpggxichh}
+Performance optimizations of integrity checking based on Merkle trees | Salaheddine Ouaarab {Salaheddine Ouaarab Dblpbfixfjdi}; Guillaume Duc {Guillaume Duc Dblpacxgjjb}; Renaud Pacalet {Renaud Pacalet Dblpcixhei}

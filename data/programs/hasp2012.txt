@@ -1,0 +1,12 @@
+# HASP 2012 (1st HASP), held with MICRO 2012
+# source: https://doi.org/10.1109/MICROW.2012; https://dblp.org/db/conf/micro/ (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Papers | 
+From Cryptography to Hardware: Analyzing Embedded Xilinx BRAM for Cryptographic Applications | Shivam Bhasin {Shivam Bhasin Dblpjexhidh}; Sylvain Guilley {Sylvain Guilley Dblpigxcdjg}; Jean-Luc Danger {Jean-Luc Danger Dblpfcxegij}
+Power analysis of hardware implementations protected with secret sharing | Guido Bertoni {Guido Bertoni Dblpbxguidobertoni}; Joan Daemen {Joan Daemen Dblpjdxdjgc}; Nicolas Debande {Nicolas Debande Dblpbbfxedij}; Thanh-Ha Le {Thanh-Ha Le Dblpaixjibc}; Michaël Peeters {Michaël Peeters Dblpfdxdadj}; Gilles Van Assche {Gilles Van Assche Dblpajxffaf}
+Hardware Prefetchers Leak: A Revisit of SVF for Cache-Timing Attacks | Sarani Bhattacharya {Sarani Bhattacharya Dblpbdaxdcdg}; Chester Rebeiro {Chester Rebeiro Dblpdhxebcj}; Debdeep Mukhopadhyay {Debdeep Mukhopadhyay Dblpifxdahj}
+PHAP: Password based Hardware Authentication using PUFs | Raghavan Kumar {Raghavan Kumar Dblpcfxjjhj}; Wayne P. Burleson {Wayne P. Burleson Dblpbxwaynepburleson}
+Wavelet transform based pre-processing for side channel analysis | Nicolas Debande {Nicolas Debande Dblpbbfxedij}; Youssef Souissi {Youssef Souissi Dblpafxihfj}; M. Abdelaziz Elaabid {M. Abdelaziz Elaabid Dblpbhxiada}; Sylvain Guilley {Sylvain Guilley Dblpigxcdjg}; Jean-Luc Danger {Jean-Luc Danger Dblpfcxegij}
+An 8-bit AVR-Based Elliptic Curve Cryptographic RISC Processor for the Internet of Things | Erich Wenger {Erich Wenger Dblpjhxjafa}; Johann Großschädl {Johann Großschädl Dblpgxjgrossschadl}
+Security verification of hardware-enabled attestation protocols | Tianwei Zhang {Tianwei Zhang Dblphhxhjacye}; Jakub Szefer {Jakub Szefer Dblpggxichh}; Ruby B. Lee {Ruby B. Lee Dblpihxehag}
+Continuous Remote Mobile Identity Management Using Biometric Integrated Touch-Display | Tao Feng {Tao Feng Dblpbcxehheybb}; Ziyi Liu {Ziyi Liu Dblpajxdaieyc}; Bogdan Carbunar {Bogdan Carbunar Dblpcaxehhh}; Dainis Boumber {Dainis Boumber Dblpbbixijfb}; Weidong Shi {Weidong Shi Dblpdfxhd}

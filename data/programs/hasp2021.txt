@@ -1,0 +1,16 @@
+# HASP 2021 (10th HASP), held with MICRO 2021
+# source: https://www.haspworkshop.org/2021/; https://dblp.org/db/conf/micro/ (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Ruby B. Lee {Ruby B. Lee Dblpihxehag} [organizer]; Weidong Shi {Weidong Shi Dblpdfxhd} [organizer]; Jakub Szefer {Jakub Szefer Dblpggxichh} [organizer]
+@session Programme | 
+@invited Arm Confidential Compute Architecture - Enhancing Security on Armv9-A | Mark Knight {Mark Knight Dblpchfxfaji}; Gareth Stockwell {Gareth Stockwell Dblpddaxibgc}
+@session Papers | 
+SPARSE: Spatially Aware LFI Resilient State Machine Encoding | Muhtadi Choudhury {Muhtadi Choudhury Dblpcgbxeibh}; Shahin Tajik {Shahin Tajik Dblpbdjxhdhi}; Domenic Forte {Domenic Forte Dblpacxicbh}
+Practical and Scalable Security Verification of Secure Architectures | Tianwei Zhang {Tianwei Zhang Dblphhxhjacye}; Jakub Szefer {Jakub Szefer Dblpggxichh}; Ruby B. Lee {Ruby B. Lee Dblpihxehag}
+A Novel Memory Management for RISC-V Enclaves | Haonan Li {Haonan Li Dblpdccxghij}; Weijie Huang {Weijie Huang Dblpfhxbacbjyb}; Mingde Ren {Mingde Ren Dblpdccxgeid}; Hongyi Lu {Hongyi Lu Dblpgexghcd}; Zhenyu Ning {Zhenyu Ning Dblpehxifdf}; Heming Cui {Heming Cui Dblpfjxffgf}; Fengwei Zhang {Fengwei Zhang Dblpcaxbbcecyb}
+Towards Trusted IoT Sensing Systems: Implementing PUF as Secure Key Generator for Root of Trust and Message Authentication Code | Kota Yoshida {Kota Yoshida Dblpbhdxhfeg}; Kuniyasu Suzaki {Kuniyasu Suzaki Dblpccxchie}; Takeshi Fujino {Takeshi Fujino Dblphdxgefh}
+Lessons Learned from Blockchain Applications of Trusted Execution Environments and Implications for Future Research | Rabimba Karanjai {Rabimba Karanjai Dblpcidxffff}; Weidong Shi {Weidong Shi Dblpdfxhd}; Lei Xu {Lei Xu Dblpbjxdgaybc}; Lin Chen {Lin Chen Dblpbdxdehjyj}; Fengwei Zhang {Fengwei Zhang Dblpcaxbbcec}; Zhimin Gao {Zhimin Gao Dblpbegxcggb}
+Short Paper: A Quantum Circuit Obfuscation Methodology for Security and Privacy | Aakarshitha Suresh {Aakarshitha Suresh Dblpcjaxbejd}; Abdullah Ash-Saki {Abdullah Ash-Saki Dblpcdexbeja}; Mahababul Alam {Mahababul Alam Dblpdccxgfdg}; Rasit Onur Topaloglu {Rasit Onur Topaloglu Dblphfxgegi}; Swaroop Ghosh {Swaroop Ghosh Dblpjbxcahc}
+Short Paper: Device- and Locality-Specific Fingerprinting of Shared NISQ Quantum Computers | Allen Mi {Allen Mi Dblpdbexgfii}; Shuwen Deng {Shuwen Deng Dblpbjhxbdfd}; Jakub Szefer {Jakub Szefer Dblpggxichh}
+InTrust-IoT: Intelligent Ecosystem based on Power Profiling of Trusted device(s) in IoT for Hardware Trojan Detection | Hawzhin Mohammed {Hawzhin Mohammed Dblpbjexgjfh}; Faiq Khalid {Faiq Khalid Dblpbefxfece}; Paul Sawyer {Paul Sawyer Dblphgxgfja}; Gabriella Cataloni {Gabriella Cataloni Dblpdccxhbge}; Syed Rafay Hasan {Syed Rafay Hasan Dblpgjxbcbj}

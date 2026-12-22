@@ -1,0 +1,20 @@
+# HASP 2023 (12th HASP), held with MICRO 2023
+# source: https://www.haspworkshop.org/2023/; https://dblp.org/db/conf/hasp/ (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Wenjie Xiong {Wenjie Xiong Dblpbhhxccfh} [organizer]; Tianwei Zhang {Tianwei Zhang Dblphhxhjacye} [organizer]; Ruby B. Lee {Ruby B. Lee Dblpihxehag} [organizer]; Weidong Shi {Weidong Shi Dblpdfxhd} [organizer]; Jakub Szefer {Jakub Szefer Dblpggxichh} [organizer]
+@session Programme | 
+@keynote Secure Hardware for Machine Learning, Machine Learning for Hardware Security | G. Edward Suh {G. Edward Suh Dblpajxfgfh}
+@keynote Hardware Security of Quantum Computers | Jakub Szefer {Jakub Szefer Dblpggxichh}
+@session Papers | 
+SEIF: Augmented Symbolic Execution for Information Flow in Hardware Designs | Kaki Ryan {Kaki Ryan Dblpdeexfhdi}; Matthew Gregoire {Matthew Gregoire Dblpdcbxecaa}; Cynthia Sturton {Cynthia Sturton Dblpfexhfgd}
+EntryBleed: A Universal KASLR Bypass against KPTI on Linux | William Liu {William Liu Dblpdhxgigh}; Joseph Ravichandran {Joseph Ravichandran Dblpcgcxgefa}; Mengjia Yan {Mengjia Yan Dblpbdhxafja}
+Triton: Software-Defined Threat Model for Secure Multi-Tenant ML Inference Accelerators | Sarbartha Banerjee {Sarbartha Banerjee Dblpccexihef}
+Automated Security Analysis for Real-World IoT Devices | Lélio Brun {Lélio Brun Dblpcabxeiag}; Ichiro Hasuo {Ichiro Hasuo Dblpcgxefec}; Yasushi Ono {Yasushi Ono Dblpbiaxhdih}; Taro Sekiyama {Taro Sekiyama Dblpbffxibch}
+DINAR: Enabling Distribution Agnostic Noise Injection in Machine Learning Hardware | Karthik Ganesan {Karthik Ganesan Dblpidxgjhcyc}; Viktor Karyofyllis {Viktor Karyofyllis Dblpdfjxffbe}; Julianne Attai {Julianne Attai Dblpdfjxffgj}; Ahmed Hamoda {Ahmed Hamoda Dblpdfjxfffh}; Natalie Enright Jerger {Natalie Enright Jerger Dblpgbxfeic}
+DeMiST: Detection and Mitigation of Stealthy Analog Hardware Trojans | Enahoro Oriero {Enahoro Oriero Dblpbifxgjed}; Faiq Khalid {Faiq Khalid Dblpbefxfece}; Syed Rafay Hasan {Syed Rafay Hasan Dblpgjxbcbj}
+Data Processing Unit's Entry into Confidential Computing | Reshma Lal {Reshma Lal Dblphbxiebb}; James B. Anderson {James B. Anderson Dblpbdbxhfji}; Andrew Jackson {Andrew Jackson Dblpchxddihyf}
+SoK: Fault Injection Attacks on Cryptosystems | Tinghung Chiu {Tinghung Chiu Dblpdfjxffhb}; Wenjie Xiong {Wenjie Xiong Dblpbhhxccfh}
+Towards a Formally Verified Security Monitor for VM-based Confidential Computing | Wojciech Ozga {Wojciech Ozga Dblpcdexacic}
+SoK: A First Order Survey of Quantum Supply Dynamics and Threat Landscapes | Subrata Das {Subrata Das Dblpgexchgh}
+A gem5 based Platform for Micro-Architectural Security Analysis | Quentin Forcioli {Quentin Forcioli Dblpdafxfcih}; Jean-Luc Danger {Jean-Luc Danger Dblpfcxegij}; Sumanta Chaudhuri {Sumanta Chaudhuri Dblpcgxgjgj}

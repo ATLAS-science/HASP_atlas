@@ -1,0 +1,13 @@
+# HASP 2022 (11th HASP), held with MICRO 2022
+# source: https://www.haspworkshop.org/2022/; https://dblp.org/db/conf/hasp/ (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Ruby B. Lee {Ruby B. Lee Dblpihxehag} [organizer]; Weidong Shi {Weidong Shi Dblpdfxhd} [organizer]; Jakub Szefer {Jakub Szefer Dblpggxichh} [organizer]; Tianwei Zhang {Tianwei Zhang Dblphhxhjacye} [organizer]
+@session Papers | 
+ALARM: Active LeArning of Rowhammer Mitigations | Amir Naseredini {Amir Naseredini Dblpdahxdagj}; Martin Berger {Martin Berger Dblpfixcae}; Matteo Sammartino {Matteo Sammartino Dblpbcaxcbhj}; Shale Xiong {Shale Xiong Dblpbjixeacc}
+Side-Channel Analysis and Countermeasure Design for Implementation of Curve448 on Cortex-M4 | Mojtaba Bisheh-Niasar {Mojtaba Bisheh-Niasar Dblpchaxhddf}; Mila Anastasova {Mila Anastasova Dblpcgdxghbg}; Abubakr Abdulgadir {Abubakr Abdulgadir Dblpcbexajfa}; Hwajeong Seo {Hwajeong Seo Dblpbcbxeffe}; Reza Azarderakhsh {Reza Azarderakhsh Dblpbexheei}
+SFP: Providing System Call Flow Protection against Software and Fault Attacks | Robert Schilling {Robert Schilling Dblpbfdxgbjc}; Pascal Nasahl {Pascal Nasahl Dblpcchxdejd}; Martin Unterguggenberger {Martin Unterguggenberger Dblpdcgxagad}; Stefan Mangard {Stefan Mangard Dblpjbxeidb}
+Clueless: A Tool Characterising Values Leaking as Addresses | Xiaoyue Chen {Xiaoyue Chen Dblpdjxidfcybb}; Pavlos Aimoniotis {Pavlos Aimoniotis Dblpcihxeebh}; Stefanos Kaxiras {Stefanos Kaxiras Dblpkxstefanoskaxiras}
+SoK: How Not to Architect Your Next-Generation TEE Malware? | Kubilay Ahmet Küçük {Kubilay Ahmet Küçük Dblpbjcxihba}; Steve Moyle {Steve Moyle Dblpebxjih}; Andrew Martin {Andrew Martin Dblpicxggie}; Alexandru Mereacre {Alexandru Mereacre Dblpcaxcfjh}; Nicholas Allott {Nicholas Allott Dblpddbxcdji}
+Robust and Secure Hybrid Quantum-Classical Computation on Untrusted Cloud-Based Quantum Hardware | Suryansh Upadhyay {Suryansh Upadhyay Dblpdcbxfgge}; Swaroop Ghosh {Swaroop Ghosh Dblpjbxcahc}
+Short Paper: Static and Microarchitectural ML-Based Approaches For Detecting Spectre Vulnerabilities and Attacks | Chidera Biringa {Chidera Biringa Dblpcijxhdhi}; Gaspard Baye {Gaspard Baye Dblpdaixbgih}; Gökhan Kul {Gökhan Kul Dblpbefxhghg}
