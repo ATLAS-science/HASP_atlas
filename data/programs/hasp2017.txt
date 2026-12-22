@@ -1,0 +1,14 @@
+# HASP 2017 (6th HASP), held with ISCA 2017
+# source: https://dblp.org/db/conf/isca/hasp2017.html; https://dblp.org/db/conf/isca/ (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Ruby B. Lee {Ruby B. Lee Dblpihxehag} [organizer]; Weidong Shi {Weidong Shi Dblpdfxhd} [organizer]; Jakub Szefer {Jakub Szefer Dblpggxichh} [organizer]
+@session Papers | 
+A Lightweight AES Implementation Against Bivariate First-Order DPA Attacks | Weize Yu {Weize Yu Dblpbgdxdgic}; Selçuk Köse {Selçuk Köse Dblpijxddbj}
+Shakti-T: A RISC-V Processor with Light Weight Security Extensions | Arjun Menon {Arjun Menon Dblpifxbbaii}; Subadra Murugan {Subadra Murugan Dblpcbjxjaja}; Chester Rebeiro {Chester Rebeiro Dblpdhxebcj}; Neel Gala {Neel Gala Dblpbebxafih}; Kamakoti Veezhinathan {Kamakoti Veezhinathan Dblpcfxdddg}
+Host-Based Dos Attacks and Defense in the Cloud | Tianwei Zhang {Tianwei Zhang Dblphhxhjacye}; Ruby B. Lee {Ruby B. Lee Dblpihxehag}
+SeM: A CPU Architecture Extension for Secure Remote Computing | Ofir Shwartz {Ofir Shwartz Dblpbibxjbgb}; Yitzhak Birk {Yitzhak Birk Dblpefxgagh}
+Lightweight Block Cipher Circuits for Automotive and IoT Sensor Devices | Santosh Ghosh {Santosh Ghosh Dblpbfxfagd}; Rafael Misoczki {Rafael Misoczki Dblpdbxhfah}; Li Zhao {Li Zhao Dblpjhxehaiyc}; Manoj R. Sastry {Manoj R. Sastry Dblpafxdigf}
+Position Paper: Challenges Towards Securing Hardware-assisted Execution Environments | Zhenyu Ning {Zhenyu Ning Dblpehxifdf}; Fengwei Zhang {Fengwei Zhang Dblpcaxbbcecyb}; Weisong Shi {Weisong Shi Dblpsxweisongshi}; Weidong Shi {Weidong Shi Dblphdxfcca}
+Intel® Software Guard Extensions (Intel® SGX) Architecture for Oversubscription of Secure Memory in a Virtualized Environment | Somnath Chakrabarti {Somnath Chakrabarti Dblphhxiaah}; Rebekah Leslie-Hurd {Rebekah Leslie-Hurd Dblpbgfxcdgj}; Mona Vij {Mona Vij Dblpehxjcfg}; Frank McKeen {Frank McKeen Dblpbfbxhfdd}; Carlos V. Rozas {Carlos V. Rozas Dblpfaxjahj}; Dror Caspi {Dror Caspi Dblpbgfxcdgg}; Ilya Alexandrovich {Ilya Alexandrovich Dblpbfbxhfbc}; Ittai Anati {Ittai Anati Dblpbiexjifc}
+HA2lloc: Hardware-Assisted Secure Allocator | Orlando Arias {Orlando Arias Dblpbgdxdgif}; Dean Sullivan {Dean Sullivan Dblpbeexefhi}; Yier Jin {Yier Jin Dblpdexhfg}

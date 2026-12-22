@@ -1,0 +1,204 @@
+edition,year,kind,title,people,session,track,programme
+1,2012,session,Papers,,,,hasp2012.txt
+1,2012,paper,From Cryptography to Hardware: Analyzing Embedded Xilinx BRAM for Cryptographic Applications,Shivam Bhasin; Sylvain Guilley; Jean-Luc Danger,Papers,,hasp2012.txt
+1,2012,paper,Power analysis of hardware implementations protected with secret sharing,Guido Bertoni; Joan Daemen; Nicolas Debande; Thanh-Ha Le; Michaël Peeters; Gilles Van Assche,Papers,,hasp2012.txt
+1,2012,paper,Hardware Prefetchers Leak: A Revisit of SVF for Cache-Timing Attacks,Sarani Bhattacharya; Chester Rebeiro; Debdeep Mukhopadhyay,Papers,,hasp2012.txt
+1,2012,paper,PHAP: Password based Hardware Authentication using PUFs,Raghavan Kumar; Wayne P. Burleson,Papers,,hasp2012.txt
+1,2012,paper,Wavelet transform based pre-processing for side channel analysis,Nicolas Debande; Youssef Souissi; M. Abdelaziz Elaabid; Sylvain Guilley; Jean-Luc Danger,Papers,,hasp2012.txt
+1,2012,paper,An 8-bit AVR-Based Elliptic Curve Cryptographic RISC Processor for the Internet of Things,Erich Wenger; Johann Großschädl,Papers,,hasp2012.txt
+1,2012,paper,Security verification of hardware-enabled attestation protocols,Tianwei Zhang; Jakub Szefer; Ruby B. Lee,Papers,,hasp2012.txt
+1,2012,paper,Continuous Remote Mobile Identity Management Using Biometric Integrated Touch-Display,Tao Feng; Ziyi Liu; Bogdan Carbunar; Dainis Boumber; Weidong Shi,Papers,,hasp2012.txt
+2,2013,session,Organizers,,,,hasp2013.txt
+2,2013,talk,Organizing committee,Ruby B. Lee (organizer); Weidong Shi (organizer),Organizers,,hasp2013.txt
+2,2013,session,Papers,,,,hasp2013.txt
+2,2013,paper,Red team vs. blue team hardware trojan analysis: detection of a hardware trojan on an actual ASIC,Michael Muehlberghuber; Frank K. Gürkaynak; Thomas Korak; Philipp Dunst; Michael Hutter,Papers,,hasp2013.txt
+2,2013,paper,Side channel vulnerability metrics: the promise and the pitfalls,Tianwei Zhang; Fangfei Liu; Si Chen; Ruby B. Lee,Papers,,hasp2013.txt
+2,2013,paper,Security testing of a secure cache design,Fangfei Liu; Ruby B. Lee,Papers,,hasp2013.txt
+2,2013,paper,Evaluation of delay PUFs on CMOS 65 nm technology: ASIC vs FPGA,Zouha Cherif; Jean-Luc Danger; Florent Lozach; Yves Mathieu; Lilian Bossuet,Papers,,hasp2013.txt
+2,2013,paper,Secure memories resistant to both random errors and fault injection attacks using nonlinear error correction codes,Shizun Ge; Zhen Wang; Pei Luo; Mark G. Karpovsky,Papers,,hasp2013.txt
+2,2013,paper,Micro-architectural support for metadata coherence in multi-core dynamic information flow tracking,Juan Carlos Martínez Santos; Yunsi Fei,Papers,,hasp2013.txt
+2,2013,paper,Practical template-algebraic side channel attacks with extremely low data complexity,Yossef Oren; Ofir Weisse; Avishai Wool,Papers,,hasp2013.txt
+2,2013,paper,Unraveling timewarp: what all the fuzz is about?,Sarani Bhattacharya; Chester Rebeiro; Debdeep Mukhopadhyay,Papers,,hasp2013.txt
+2,2013,paper,Side-channel indistinguishability,Claude Carlet; Sylvain Guilley,Papers,,hasp2013.txt
+2,2013,paper,Innovative instructions and software model for isolated execution,Frank McKeen; Ilya Alexandrovich; Alex Berenzon; Carlos V. Rozas; Hisham Shafi; Vedvyas Shanbhogue; Uday R. Savagaonkar,Papers,,hasp2013.txt
+2,2013,paper,Using innovative instructions to create trustworthy software solutions,Matthew Hoekstra; Reshma Lal; Pradeep Pappachan; Vinay Phegade; Juan del Cuvillo,Papers,,hasp2013.txt
+3,2014,session,Organizers,,,,hasp2014.txt
+3,2014,talk,Organizing committee,Ruby B. Lee (organizer); Weidong Shi (organizer),Organizers,,hasp2014.txt
+3,2014,session,Papers,,,,hasp2014.txt
+3,2014,paper,An algorithm for detecting contention-based covert timing channels on shared hardware,Jie Chen; Guru Venkataramani,Papers,,hasp2014.txt
+3,2014,paper,Constructing timing-based covert channels in mobile networks by adjusting CPU frequency,Mengchao Yue; William H. Robinson; Lanier A. Watkins; Cherita L. Corbett,Papers,,hasp2014.txt
+3,2014,paper,Morpheus: benchmarking computational diversity in mobile malware,Mikhail Kazdagli; Ling Huang; Vijay Janapa Reddi; Mohit Tiwari,Papers,,hasp2014.txt
+3,2014,paper,The role of the fault model in DFA against AES,Claudio Ferretti; Silvia Mella; Filippo Melzani,Papers,,hasp2014.txt
+3,2014,paper,Seasoning effect based side channel attacks to AES implementation with phase change memory,Lei Xu; Weidong Shi; Nicholas DeSalvo,Papers,,hasp2014.txt
+3,2014,paper,Side channel analysis on an embedded hardware fingerprint biometric comparator & low cost countermeasures,Taoufik Chouta; Tarik Graba; Jean-Luc Danger; Julien Bringer; Maël Berthier; Yves Bocktaels; Mélanie Favre; Hervé Chabanne,Papers,,hasp2014.txt
+3,2014,paper,Side-channel leakage and trace compression using normalized inter-class variance,Shivam Bhasin; Jean-Luc Danger; Sylvain Guilley; Zakaria Najm,Papers,,hasp2014.txt
+3,2014,paper,PUMP: a programmable unit for metadata processing,Udit Dhawan; Nikos Vasilakis; Raphael Rubin; Silviu Chiricescu; Jonathan M. Smith; Thomas F. Knight Jr.; Benjamin C. Pierce; André DeHon,Papers,,hasp2014.txt
+3,2014,paper,Towards fast hardware memory integrity checking with skewed Merkle trees,Jakub Szefer; Sebastian Biedermann,Papers,,hasp2014.txt
+3,2014,paper,Scalable and efficient implementation of correlation power analysis using graphics processing units (GPUs),Tushar Swamy; Neel Shah; Pei Luo; Yunsi Fei; David R. Kaeli,Papers,,hasp2014.txt
+3,2014,paper,Memory bandwidth reservation in the cloud to avoid information leakage in the memory controller,Akhila Gundu; Gita Sreekumar; Ali Shafiee; Seth H. Pugsley; Hardik B. Jain; Rajeev Balasubramonian; Mohit Tiwari,Papers,,hasp2014.txt
+4,2015,session,Organizers,,,,hasp2015.txt
+4,2015,talk,Organizing committee,Ruby B. Lee (organizer); Weidong Shi (organizer),Organizers,,hasp2015.txt
+4,2015,session,Papers,,,,hasp2015.txt
+4,2015,paper,Side-channel analysis of MAC-Keccak hardware implementations,Pei Luo; Yunsi Fei; Xin Fang; A. Adam Ding; David R. Kaeli; Miriam Leeser,Papers,,hasp2015.txt
+4,2015,paper,Support vector regression: exploiting machine learning techniques for leakage modeling,Dirmanto Jap; Marc Stöttinger; Shivam Bhasin,Papers,,hasp2015.txt
+4,2015,paper,Towards a practical solution to detect code reuse attacks on ARM mobile devices,Yongje Lee; Ingoo Heo; Dongil Hwang; Kyungmin Kim; Yunheung Paek,Papers,,hasp2015.txt
+4,2015,paper,Can randomized mapping secure instruction caches from side-channel attacks?,Fangfei Liu; Hao Wu; Ruby B. Lee,Papers,,hasp2015.txt
+4,2015,paper,Covert channels through branch predictors: a feasibility study,Dmitry Evtyushkin; Dmitry V. Ponomarev; Nael B. Abu-Ghazaleh,Papers,,hasp2015.txt
+4,2015,paper,Exploring the performance implications of memory safety primitives in many-core processors executing multi-threaded workloads,Masab Ahmad; Syed Kamran Haider; Farrukh Hijaz; Marten van Dijk; Omer Khan,Papers,,hasp2015.txt
+4,2015,paper,Exploiting small leakages in masks to turn a second-order attack into a first-order attack,Alexander DeTrano; Sylvain Guilley; Xiaofei Guo; Naghmeh Karimi; Ramesh Karri,Papers,,hasp2015.txt
+4,2015,paper,Hardware overhead analysis of programmability in ARX crypto processing,Mohamed El-Hadedy; Kevin Skadron,Papers,,hasp2015.txt
+4,2015,paper,Predicting program phases and defending against side-channel attacks using hardware performance counters,Junaid Nomani; Jakub Szefer,Papers,,hasp2015.txt
+4,2015,paper,Performance optimizations of integrity checking based on Merkle trees,Salaheddine Ouaarab; Guillaume Duc; Renaud Pacalet,Papers,,hasp2015.txt
+5,2016,session,Organizers,,,,hasp2016.txt
+5,2016,talk,Organizing committee,Ruby B. Lee (organizer); Weidong Shi (organizer); Jakub Szefer (organizer),Organizers,,hasp2016.txt
+5,2016,session,Papers,,,,hasp2016.txt
+5,2016,paper,Using Scan Side Channel for Detecting IP Theft,Leonid Azriel; Ran Ginosar; Shay Gueron; Avi Mendelson,Papers,,hasp2016.txt
+5,2016,paper,Can Data-Only Exploits be Detected at Runtime Using Hardware Events?: A Case Study of the Heartbleed Vulnerability,Gildo Torres; Chen Liu,Papers,,hasp2016.txt
+5,2016,paper,SoK: A Study of Using Hardware-assisted Isolated Execution Environments for Security,Fengwei Zhang; Hongwei Zhang,Papers,,hasp2016.txt
+5,2016,paper,"SIMD Instruction Set Extensions for Keccak with Applications to SHA-3, Keyak and Ketje",Hemendra K. Rawat; Patrick Schaumont,Papers,,hasp2016.txt
+5,2016,paper,Architectural Supports to Protect OS Kernels from Code-Injection Attacks,Hyungon Moon; Jinyong Lee; Dongil Hwang; Seonhwa Jung; Jiwon Seo; Yunheung Paek,Papers,,hasp2016.txt
+5,2016,paper,A Formal Security Analysis of Even-Odd Sequential Prefetching in Profiled Cache-Timing Attacks,Sarani Bhattacharya; Chester Rebeiro; Debdeep Mukhopadhyay,Papers,,hasp2016.txt
+5,2016,paper,Template Attacks with Partial Profiles and Dirichlet Priors: Application to Timing Attacks,Eloi de Chérisey; Sylvain Guilley; Olivier Rioul; Darshana Jayasinghe,Papers,,hasp2016.txt
+5,2016,paper,FAME: Fault-attack Aware Microprocessor Extensions for Hardware Fault Detection and Software Fault Response,Bilgiday Yuce; Nahid Farhady Ghalaty; Chinmay Deshpande; Conor Patrick; Leyla Nazhandali; Patrick Schaumont,Papers,,hasp2016.txt
+5,2016,paper,Implicit Sensor-based Authentication of Smartphone Users with Smartwatch,Wei-Han Lee; Ruby B. Lee,Papers,,hasp2016.txt
+5,2016,paper,Intel® Software Guard Extensions (Intel® SGX) Support for Dynamic Memory Management Inside an Enclave,Frank McKeen; Ilya Alexandrovich; Ittai Anati; Dror Caspi; Simon Johnson; Rebekah Leslie-Hurd; Carlos V. Rozas,Papers,,hasp2016.txt
+5,2016,paper,Intel® Software Guard Extensions (Intel® SGX) Software Support for Dynamic Memory Allocation inside an Enclave,Bin Cedric Xing; Mark Shanahan; Rebekah Leslie-Hurd,Papers,,hasp2016.txt
+6,2017,session,Organizers,,,,hasp2017.txt
+6,2017,talk,Organizing committee,Ruby B. Lee (organizer); Weidong Shi (organizer); Jakub Szefer (organizer),Organizers,,hasp2017.txt
+6,2017,session,Papers,,,,hasp2017.txt
+6,2017,paper,A Lightweight AES Implementation Against Bivariate First-Order DPA Attacks,Weize Yu; Selçuk Köse,Papers,,hasp2017.txt
+6,2017,paper,Shakti-T: A RISC-V Processor with Light Weight Security Extensions,Arjun Menon; Subadra Murugan; Chester Rebeiro; Neel Gala; Kamakoti Veezhinathan,Papers,,hasp2017.txt
+6,2017,paper,Host-Based Dos Attacks and Defense in the Cloud,Tianwei Zhang; Ruby B. Lee,Papers,,hasp2017.txt
+6,2017,paper,SeM: A CPU Architecture Extension for Secure Remote Computing,Ofir Shwartz; Yitzhak Birk,Papers,,hasp2017.txt
+6,2017,paper,Lightweight Block Cipher Circuits for Automotive and IoT Sensor Devices,Santosh Ghosh; Rafael Misoczki; Li Zhao; Manoj R. Sastry,Papers,,hasp2017.txt
+6,2017,paper,Position Paper: Challenges Towards Securing Hardware-assisted Execution Environments,Zhenyu Ning; Fengwei Zhang; Weisong Shi; Weidong Shi,Papers,,hasp2017.txt
+6,2017,paper,Intel® Software Guard Extensions (Intel® SGX) Architecture for Oversubscription of Secure Memory in a Virtualized Environment,Somnath Chakrabarti; Rebekah Leslie-Hurd; Mona Vij; Frank McKeen; Carlos V. Rozas; Dror Caspi; Ilya Alexandrovich; Ittai Anati,Papers,,hasp2017.txt
+6,2017,paper,HA2lloc: Hardware-Assisted Secure Allocator,Orlando Arias; Dean Sullivan; Yier Jin,Papers,,hasp2017.txt
+7,2018,session,Organizers,,,,hasp2018.txt
+7,2018,talk,Organizing committee,Ruby B. Lee (organizer); Weidong Shi (organizer); Jakub Szefer (organizer),Organizers,,hasp2018.txt
+7,2018,session,Papers,,,,hasp2018.txt
+7,2018,paper,NIGHTs-WATCH: a cache-based side-channel intrusion detector using hardware performance counters,Maria Mushtaq; Ayaz Akram; Muhammad Khurram Bhatti; Maham Chaudhry; Vianney Lapotre; Guy Gogniat,Papers,,hasp2018.txt
+7,2018,paper,Cache timing side-channel vulnerability checking with computation tree logic,Shuwen Deng; Wenjie Xiong; Jakub Szefer,Papers,,hasp2018.txt
+7,2018,paper,BASTION-SGX: bluetooth and architectural support for trusted I/O on SGX,Travis Peters; Reshma Lal; Srikanth Varadarajan; Pradeep Pappachan; David Kotz,Papers,,hasp2018.txt
+7,2018,paper,An MLP-aware leakage-free memory controller,Andrew Vuong; Ali Shafiee; Meysam Taassori; Rajeev Balasubramonian,Papers,,hasp2018.txt
+7,2018,paper,"Spectres, virtual ghosts, and hardware support",Xiaowan Dong; Zhuojia Shen; John Criswell; Alan L. Cox; Sandhya Dwarkadas,Papers,,hasp2018.txt
+7,2018,paper,SMARTS: secure memory assurance of RISC-V trusted SoC,Ming Ming Wong; Jawad Haj-Yahya; Anupam Chattopadhyay,Papers,,hasp2018.txt
+7,2018,paper,Rapid detection of rowhammer attacks using dynamic skewed hash tree,Saru Vig; Siew-Kei Lam; Sarani Bhattacharya; Debdeep Mukhopadhyay,Papers,,hasp2018.txt
+7,2018,paper,A case for exposing extra-architectural state in the ISA: position paper,Jason Lowe-Power; Venkatesh Akella; Matthew K. Farrens; Samuel T. King; Christopher J. Nitta,Papers,,hasp2018.txt
+7,2018,paper,A comparison study of intel SGX and AMD memory encryption technology,Saeid Mofrad; Fengwei Zhang; Shiyong Lu; Weidong Shi,Papers,,hasp2018.txt
+7,2018,paper,Fault injection attacks on emerging non-volatile memory and countermeasures,Mohammad Nasim Imtiaz Khan; Swaroop Ghosh,Papers,,hasp2018.txt
+8,2019,session,Organizers,,,,hasp2019.txt
+8,2019,talk,Organizing committee,Ruby B. Lee (organizer); Weidong Shi (organizer); Jakub Szefer (organizer),Organizers,,hasp2019.txt
+8,2019,session,Papers,,,,hasp2019.txt
+8,2019,paper,Detecting Non-Control-Flow Hijacking Attacks Using Contextual Execution Information,Gildo Torres; Zhiliu Yang; Zander Blasingame; James Bruska; Chen Liu,Papers,,hasp2019.txt
+8,2019,paper,Cracking Randomized Coalescing Techniques with An Efficient Profiling-Based Side-Channel Attack to GPU,Xin Wang; Wei Zhang,Papers,,hasp2019.txt
+8,2019,paper,CoWLight: Hardware Assisted Copy-on-Write Fault Handling for Secure Deduplication,Santhosh Kumar T; Debadatta Mishra; Biswabandan Panda; Nayan Deshmukh,Papers,,hasp2019.txt
+8,2019,paper,Position Paper: Progressive Memory Safety for WebAssembly,Craig Disselkoen; John Renner; Conrad Watt; Tal Garfinkel; Amit Levy; Deian Stefan,Papers,,hasp2019.txt
+8,2019,paper,EA-PLRU: Enclave-Aware Cache Replacement,Atsuko Shimizu; Daniel Townley; Mohit Joshi; Dmitry V. Ponomarev,Papers,,hasp2019.txt
+8,2019,paper,Scaling Intel® Software Guard Extensions Applications with Intel® SGX Card,Somnath Chakrabarti; Matthew Hoekstra; Dmitrii Kuvaiskii; Mona Vij,Papers,,hasp2019.txt
+8,2019,paper,SecChisel Framework for Security Verification of Secure Processor Architectures,Shuwen Deng; Doguhan Gümüsoglu; Wenjie Xiong; Sercan Sari; Y. Serhan Gener; Corine Lu; Onur Demir; Jakub Szefer,Papers,,hasp2019.txt
+8,2019,paper,Security Analysis of Processor Instruction Set Architecture for Enforcing Control-Flow Integrity,Vedvyas Shanbhogue; Deepak Gupta; Ravi Sahita,Papers,,hasp2019.txt
+9,2020,session,Organizers,,,,hasp2020.txt
+9,2020,talk,Organizing committee,Jakub Szefer (organizer); Weidong Shi (organizer); Ruby B. Lee (organizer),Organizers,,hasp2020.txt
+9,2020,session,Papers,,,,hasp2020.txt
+9,2020,paper,Implementing the Draft RISC-V Scalar Cryptography Extensions,Ben Marshall; Daniel Page; Thinh Hung Pham,Papers,,hasp2020.txt
+9,2020,paper,Analysis and Hardware Optimization of Lattice Post-Quantum Cryptography Workloads,Sandhya Koteshwara; Manoj Kumar; Pratap Pattnaik,Papers,,hasp2020.txt
+9,2020,paper,Uncovering Hidden Instructions in Armv8-A Implementations,Fredrik Strupe; Rakesh Kumar,Papers,,hasp2020.txt
+9,2020,paper,Applying the Principle of Least Privilege to System Management Interrupt Handlers with the Intel SMI Transfer Monitor,Brian Delgado; Tejaswini Vibhute; Karen L. Karavanic,Papers,,hasp2020.txt
+9,2020,paper,FPGA Bitstream Modification with Interconnect in Mind,Michail Moraitis; Elena Dubrova,Papers,,hasp2020.txt
+9,2020,paper,Position Paper: Consider Hardware-enhanced Defenses for Rootkit Attacks,Guangyuan Hu; Tianwei Zhang; Ruby B. Lee,Papers,,hasp2020.txt
+9,2020,paper,Position Paper: Defending Direct Memory Access with CHERI Capabilities,A. Theodore Markettos; John Baldwin; Ruslan Bukin; Peter G. Neumann; Simon W. Moore; Robert N. M. Watson,Papers,,hasp2020.txt
+9,2020,paper,SoK: Opportunities for Software-Hardware-Security Codesign for Next Generation Secure Computing,Deeksha Dangwal; Meghan Cowan; Armin Alaghi; Vincent T. Lee; Brandon Reagen; Caroline Trippel,Papers,,hasp2020.txt
+10,2021,session,Organizers,,,,hasp2021.txt
+10,2021,talk,Organizing committee,Ruby B. Lee (organizer); Weidong Shi (organizer); Jakub Szefer (organizer),Organizers,,hasp2021.txt
+10,2021,session,Programme,,,,hasp2021.txt
+10,2021,invited,Arm Confidential Compute Architecture - Enhancing Security on Armv9-A,Mark Knight; Gareth Stockwell,Programme,,hasp2021.txt
+10,2021,session,Papers,,,,hasp2021.txt
+10,2021,paper,SPARSE: Spatially Aware LFI Resilient State Machine Encoding,Muhtadi Choudhury; Shahin Tajik; Domenic Forte,Papers,,hasp2021.txt
+10,2021,paper,Practical and Scalable Security Verification of Secure Architectures,Tianwei Zhang; Jakub Szefer; Ruby B. Lee,Papers,,hasp2021.txt
+10,2021,paper,A Novel Memory Management for RISC-V Enclaves,Haonan Li; Weijie Huang; Mingde Ren; Hongyi Lu; Zhenyu Ning; Heming Cui; Fengwei Zhang,Papers,,hasp2021.txt
+10,2021,paper,Towards Trusted IoT Sensing Systems: Implementing PUF as Secure Key Generator for Root of Trust and Message Authentication Code,Kota Yoshida; Kuniyasu Suzaki; Takeshi Fujino,Papers,,hasp2021.txt
+10,2021,paper,Lessons Learned from Blockchain Applications of Trusted Execution Environments and Implications for Future Research,Rabimba Karanjai; Weidong Shi; Lei Xu; Lin Chen; Fengwei Zhang; Zhimin Gao,Papers,,hasp2021.txt
+10,2021,paper,Short Paper: A Quantum Circuit Obfuscation Methodology for Security and Privacy,Aakarshitha Suresh; Abdullah Ash-Saki; Mahababul Alam; Rasit Onur Topaloglu; Swaroop Ghosh,Papers,,hasp2021.txt
+10,2021,paper,Short Paper: Device- and Locality-Specific Fingerprinting of Shared NISQ Quantum Computers,Allen Mi; Shuwen Deng; Jakub Szefer,Papers,,hasp2021.txt
+10,2021,paper,InTrust-IoT: Intelligent Ecosystem based on Power Profiling of Trusted device(s) in IoT for Hardware Trojan Detection,Hawzhin Mohammed; Faiq Khalid; Paul Sawyer; Gabriella Cataloni; Syed Rafay Hasan,Papers,,hasp2021.txt
+11,2022,session,Organizers,,,,hasp2022.txt
+11,2022,talk,Organizing committee,Ruby B. Lee (organizer); Weidong Shi (organizer); Jakub Szefer (organizer); Tianwei Zhang (organizer),Organizers,,hasp2022.txt
+11,2022,session,Papers,,,,hasp2022.txt
+11,2022,paper,ALARM: Active LeArning of Rowhammer Mitigations,Amir Naseredini; Martin Berger; Matteo Sammartino; Shale Xiong,Papers,,hasp2022.txt
+11,2022,paper,Side-Channel Analysis and Countermeasure Design for Implementation of Curve448 on Cortex-M4,Mojtaba Bisheh-Niasar; Mila Anastasova; Abubakr Abdulgadir; Hwajeong Seo; Reza Azarderakhsh,Papers,,hasp2022.txt
+11,2022,paper,SFP: Providing System Call Flow Protection against Software and Fault Attacks,Robert Schilling; Pascal Nasahl; Martin Unterguggenberger; Stefan Mangard,Papers,,hasp2022.txt
+11,2022,paper,Clueless: A Tool Characterising Values Leaking as Addresses,Xiaoyue Chen; Pavlos Aimoniotis; Stefanos Kaxiras,Papers,,hasp2022.txt
+11,2022,paper,SoK: How Not to Architect Your Next-Generation TEE Malware?,Kubilay Ahmet Küçük; Steve Moyle; Andrew Martin; Alexandru Mereacre; Nicholas Allott,Papers,,hasp2022.txt
+11,2022,paper,Robust and Secure Hybrid Quantum-Classical Computation on Untrusted Cloud-Based Quantum Hardware,Suryansh Upadhyay; Swaroop Ghosh,Papers,,hasp2022.txt
+11,2022,paper,Short Paper: Static and Microarchitectural ML-Based Approaches For Detecting Spectre Vulnerabilities and Attacks,Chidera Biringa; Gaspard Baye; Gökhan Kul,Papers,,hasp2022.txt
+12,2023,session,Organizers,,,,hasp2023.txt
+12,2023,talk,Organizing committee,Wenjie Xiong (organizer); Tianwei Zhang (organizer); Ruby B. Lee (organizer); Weidong Shi (organizer); Jakub Szefer (organizer),Organizers,,hasp2023.txt
+12,2023,session,Programme,,,,hasp2023.txt
+12,2023,keynote,"Secure Hardware for Machine Learning, Machine Learning for Hardware Security",G. Edward Suh,Programme,,hasp2023.txt
+12,2023,keynote,Hardware Security of Quantum Computers,Jakub Szefer,Programme,,hasp2023.txt
+12,2023,session,Papers,,,,hasp2023.txt
+12,2023,paper,SEIF: Augmented Symbolic Execution for Information Flow in Hardware Designs,Kaki Ryan; Matthew Gregoire; Cynthia Sturton,Papers,,hasp2023.txt
+12,2023,paper,EntryBleed: A Universal KASLR Bypass against KPTI on Linux,William Liu; Joseph Ravichandran; Mengjia Yan,Papers,,hasp2023.txt
+12,2023,paper,Triton: Software-Defined Threat Model for Secure Multi-Tenant ML Inference Accelerators,Sarbartha Banerjee,Papers,,hasp2023.txt
+12,2023,paper,Automated Security Analysis for Real-World IoT Devices,Lélio Brun; Ichiro Hasuo; Yasushi Ono; Taro Sekiyama,Papers,,hasp2023.txt
+12,2023,paper,DINAR: Enabling Distribution Agnostic Noise Injection in Machine Learning Hardware,Karthik Ganesan; Viktor Karyofyllis; Julianne Attai; Ahmed Hamoda; Natalie Enright Jerger,Papers,,hasp2023.txt
+12,2023,paper,DeMiST: Detection and Mitigation of Stealthy Analog Hardware Trojans,Enahoro Oriero; Faiq Khalid; Syed Rafay Hasan,Papers,,hasp2023.txt
+12,2023,paper,Data Processing Unit's Entry into Confidential Computing,Reshma Lal; James B. Anderson; Andrew Jackson,Papers,,hasp2023.txt
+12,2023,paper,SoK: Fault Injection Attacks on Cryptosystems,Tinghung Chiu; Wenjie Xiong,Papers,,hasp2023.txt
+12,2023,paper,Towards a Formally Verified Security Monitor for VM-based Confidential Computing,Wojciech Ozga,Papers,,hasp2023.txt
+12,2023,paper,SoK: A First Order Survey of Quantum Supply Dynamics and Threat Landscapes,Subrata Das,Papers,,hasp2023.txt
+12,2023,paper,A gem5 based Platform for Micro-Architectural Security Analysis,Quentin Forcioli; Jean-Luc Danger; Sumanta Chaudhuri,Papers,,hasp2023.txt
+13,2024,session,Organizers,,,,hasp2024.txt
+13,2024,talk,Organizing committee,Wenjie Xiong (organizer); Tianwei Zhang (organizer); Qinghao Hu (organizer); Mulong Luo (organizer); Ruby B. Lee (organizer); Weidong Shi (organizer); Jakub Szefer (organizer),Organizers,,hasp2024.txt
+13,2024,session,Programme,,,,hasp2024.txt
+13,2024,keynote,"Reinforcement Learning for Microarchitectural Security: Cache Timing Channel, Speculative Execution, and Defense",Mulong Luo,Programme,,hasp2024.txt
+13,2024,keynote,"From Confidential Computing to Zero Trust, Come Along for the (Bumpy?) Ride",Mengmei Ye,Programme,,hasp2024.txt
+13,2024,keynote,Lightening the Shadows: Metadata-Light Exploit Mitigation Based on Novel Cryptography and X86,Michael LeMay,Programme,,hasp2024.txt
+13,2024,keynote,The Secure Processor Paradox: When Security Metadata Worsens Microarchitecture Security,Fan Yao,Programme,,hasp2024.txt
+13,2024,session,Papers,,,,hasp2024.txt
+13,2024,paper,SoK Paper: Power Side-Channel Malware Detection,Alexander Cathis; Ge Li; Shijia Wei; Michael Orshansky; Mohit Tiwari; Andreas Gerstlauer,Papers,,hasp2024.txt
+13,2024,paper,Towards Effective Machine Learning Models for Ransomware Detection via Low-Level Hardware Information,Chutitep Woralert; Chen Liu; Zander Blasingame,Papers,,hasp2024.txt
+13,2024,paper,"Position Paper: From Confidential Computing to Zero Trust, Come Along for the (Bumpy?) Ride",Mengmei Ye; Sandhya Koteshwara; Derren Dunn; Hubertus Franke; Chris Porter; Tobin Feldman-Fitzthum; Angelo Ruocco; Daniele Buono; Cláudio Carvalho,Papers,,hasp2024.txt
+13,2024,paper,SoK Paper: Security Concerns in Quantum Machine Learning as a Service,Satwik Kundu; Swaroop Ghosh,Papers,,hasp2024.txt
+13,2024,paper,TPU as Cryptographic Accelerator,Rabimba Karanjai; Sangwon Shin; Wujie Xiong; Xinxin Fan; Lin Chen; Tianwei Zhang; Taeweon Suh; Weidong Shi; Veronika Kuchta; Francesco Sica; Lei Xu,Papers,,hasp2024.txt
+13,2024,paper,Short Paper: Analysis of Vivado implementation strategies regarding side-channel leakage for FPGA-based AES implementations,Ali Asghar; Andreas Becher; Daniel Ziener,Papers,,hasp2024.txt
+13,2024,paper,Cryptographic Memory Tagging: Towards Stateless Integrity,Bharath Namboothiry; David Durham; Christoph Dobraunig; Michael LeMay,Papers,,hasp2024.txt
+14,2025,session,Organizers,,,,hasp2025.txt
+14,2025,talk,Organizing committee,Wenjie Xiong (organizer); Tianwei Zhang (organizer); Shuwen Deng (organizer); Ruby B. Lee (organizer); Weidong Shi (organizer); Jakub Szefer (organizer),Organizers,,hasp2025.txt
+14,2025,session,Programme,,,,hasp2025.txt
+14,2025,keynote,The Haunted Interconnect: The Scary World of Shared Interconnection Networks,John Kim,Programme,,hasp2025.txt
+14,2025,keynote,Ant's Journey in Confidential Computing: From Technology Innovation to Real-world Applications,Shoumeng Yan,Programme,,hasp2025.txt
+14,2025,keynote,"Path to the Siloso Processor: Our Recent Side-Channel Developments, and Thoughts on How to Build a Shared Security Research Platform",Trevor E. Carlson,Programme,,hasp2025.txt
+14,2025,session,Papers,,,,hasp2025.txt
+14,2025,paper,CRAFT: Characterizing and Root-Causing Fault Injection Threats at Pre-Silicon,Arsalan Ali Malik; Harshvadan Mihir; Aydin Aysu,Papers,,hasp2025.txt
+14,2025,paper,A Close Look at RMP Entry Caching and Its Security Implications in SEV-SNP,Alexis Bagia; Vincent Quentin Ulitzsch; Daniël Trujillo; Mengyuan Li; Mengjia Yan; Jean-Pierre Seifert,Papers,,hasp2025.txt
+14,2025,paper,MTU: The Multifunction Tree Unit for Accelerating Zero-Knowledge Proofs,Jianqiao Mo; Alhad Daftardar; Joey Ah-kiow; Kaiyue Guo; Benedikt Bünz; Siddharth Garg; Brandon Reagen,Papers,,hasp2025.txt
+14,2025,paper,MAGNET: Memory Tagging with Efficient Tag Prediction,Pratyush Makkar; Hossam ElAtali; Adam Caulfield; N. Asokan,Papers,,hasp2025.txt
+14,2025,paper,SquareLoop: Explore Optimal Authentication Block Strategy for ML,Jan Strzeszynski; Jianming Tong; Kyungmi Lee; Nathan Xiong; Angshuman Parashar; Joel S. Emer; Tushar Krishna; Mengjia Yan,Papers,,hasp2025.txt
+14,2025,paper,AccNimbus: Scalable Proofs of Data Possession for Cloud Storage,Collin MacDonald; Pankaj Niroula; Aashutosh Poudel; Stephen Herwig,Papers,,hasp2025.txt
+14,2025,paper,Feasibility of Scalable Performance Counter Malware Detection Framework Using LightGBM,Chutitep Woralert; Chen Liu; Zander Blasingame,Papers,,hasp2025.txt
+14,2025,paper,PathGuard: Path-Aware Syscall Filtering for IoT Embedded Systems,Sanggu Lee; Jihong Kim,Papers,,hasp2025.txt
+14,2025,paper,Enabling Gem5 for Side-Channel Power Attack Simulation of Cryptographic Algorithms,Christian Appold; Yong Hu; Ernesto Cristopher Villegas Castillo; Hans-Martin Bluethgen; Tim Leinmüller,Papers,,hasp2025.txt
+14,2025,paper,SRAM-based PUF Implementation and Bias Patterns on AMD Xilinx UltraScale+ FPGAs,Clemens Fritzsch; Wakiya Schulz; Tobias Rosenkranz; Pascal Ahr; Antonio Saavedra; Lars Renkes; Christoph Lipps; Jörn Hoffmann,Papers,,hasp2025.txt
+14,2025,paper,WeightSentry: Real-Time Bit-Flip Protection for Deep Neural Networks on GPUs,Mahmoud Abumandour; Srinija Ramichetty; Guru Venkataramani; Alaa R. Alameldeen,Papers,,hasp2025.txt
+14,2025,paper,Securing HHL Quantum Algorithm against Quantum Computer Attacks,Yizhuo Tan; Hrvoje Kukina; Jakub Szefer,Papers,,hasp2025.txt
+15,2026,session,Organizers,,,,hasp2026.txt
+15,2026,talk,Organizing committee,Wenjie Xiong (organizer); Yanan Guo (organizer); Theodoros Trochatos (organizer),Organizers,,hasp2026.txt
+15,2026,session,Programme,,,,hasp2026.txt
+15,2026,keynote,Security is not everything: evaluating the evaluation of randomized cache performance,Yuval Yarom,Programme,,hasp2026.txt
+15,2026,paper,Unfenced: Atomic Guards Against Spectre: ISA-Level Lock-Free Mitigation for Multi-Core RISC-V Processors,Muhammad Awais; Maria Mushtaq; Lirida A. B. Naviner; Jawad Haj-Yahya; Florent Bruguier,Programme,,hasp2026.txt
+15,2026,paper,Need for Thread: Using Thread Race Conditions for Timerless Side Channel Attacks and More,Timothy Lesch; Dmitry Evtyushkin,Programme,,hasp2026.txt
+15,2026,paper,Event-Driven Side Channel Exploration Using Hardware Performance Counters,Timothy Lesch; Philip Roberts; Dmitry Evtyushkin,Programme,,hasp2026.txt
+15,2026,paper,Power Side-Channel Attacks on Machine-Learning-based Quantum Error Correction Decoders,Anthony Etim; Jakub Szefer,Programme,,hasp2026.txt
+15,2026,paper,Voltage Fault Injection Against On-Device Language Models,Anthony Etim; Jakub Szefer,Programme,,hasp2026.txt
+15,2026,paper,Secure SD Cards: A Threat Model and Security Analysis,Xhani Marvin Saß; Jean-Pierre Seifert,Programme,,hasp2026.txt
+15,2026,keynote,The Unique Role of Industrial Research: Lessons from Rowhammer,Stefan Saroiu,Programme,,hasp2026.txt
+15,2026,paper,Attestable Audit: Property-Based Attestation for Proprietary Workloads without Artifact Disclosure,Takuma Imamura,Programme,,hasp2026.txt
+15,2026,paper,zkDuel: Characterizing SumCheck Prover Kernels across GPU Programming Models,Samarth Narang; Alhad Daftardar; Brandon Reagen,Programme,,hasp2026.txt
+15,2026,paper,A Case for PIM in ZKP Acceleration,Neeraj Prabhu; Jarrett Minton; Pratik Soni; Rajeev Balasubramonian,Programme,,hasp2026.txt
+15,2026,paper,FactorEQ: A Materialization-Free Hardware Architecture for Equality Polynomial Generation in SumCheck,Jingren Wei; Radu Teodorescu,Programme,,hasp2026.txt
+15,2026,paper,OptiPrime: Optimizing Private Inference through Protocol–Hardware Co-design,Jiangrui Yu; Ye Yu; Si Chen; Chenqi Lin; Wenxuan Zeng; Junfeng Fan; Mingyu Gao; Meng Li,Programme,,hasp2026.txt
+15,2026,paper,Helios: Melting Kernel Boundaries for GPU-Accelerated HE via Graph Rewriting and Microarchitecture-Aware Mapping,Yi Chen; Ziyu Tang; Chao Yang; Guang Fan; Mingzhe Zhang; Meng Li,Programme,,hasp2026.txt
+15,2026,paper,A Scalable and Secure Hardware Architecture for SLH-DSA,Luke Beckwith; Abubakr Abdulgadir; Rami Elkhatib; Reza Azarderakhsh,Programme,,hasp2026.txt
+15,2026,paper,Can FrodoKEM Run in a Millisecond? FPGA Says Yes!,Gökçe Düzyol; Muhammed Said Gündogan; Atakan Arslan,Programme,,hasp2026.txt

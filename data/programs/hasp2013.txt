@@ -1,0 +1,17 @@
+# HASP 2013 (2nd HASP), held with ISCA 2013
+# source: https://dblp.org/db/conf/isca/hasp2013.html; https://dblp.org/db/conf/isca/ (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Ruby B. Lee {Ruby B. Lee Dblpihxehag} [organizer]; Weidong Shi {Weidong Shi Dblpdfxhd} [organizer]
+@session Papers | 
+Red team vs. blue team hardware trojan analysis: detection of a hardware trojan on an actual ASIC | Michael Muehlberghuber {Michael Muehlberghuber Dblpjixbadda}; Frank K. Gürkaynak {Frank K. Gürkaynak Dblpcixgchc}; Thomas Korak {Thomas Korak Dblpfhxbbdbd}; Philipp Dunst {Philipp Dunst Dblpbfbxhfca}; Michael Hutter {Michael Hutter Dblpbbxgbge}
+Side channel vulnerability metrics: the promise and the pitfalls | Tianwei Zhang {Tianwei Zhang Dblphhxhjacye}; Fangfei Liu {Fangfei Liu Dblpbfbxhfda}; Si Chen {Si Chen Dblpjdxfedj}; Ruby B. Lee {Ruby B. Lee Dblpihxehag}
+Security testing of a secure cache design | Fangfei Liu {Fangfei Liu Dblpbfbxhfda}; Ruby B. Lee {Ruby B. Lee Dblpihxehag}
+Evaluation of delay PUFs on CMOS 65 nm technology: ASIC vs FPGA | Zouha Cherif {Zouha Cherif Dblpeexjigb}; Jean-Luc Danger {Jean-Luc Danger Dblpfcxegij}; Florent Lozach {Florent Lozach Dblpbdfxhjaf}; Yves Mathieu {Yves Mathieu Dblpgexbjbc}; Lilian Bossuet {Lilian Bossuet Dblpbcxghhj}
+Secure memories resistant to both random errors and fault injection attacks using nonlinear error correction codes | Shizun Ge {Shizun Ge Dblpbfbxhfdg}; Zhen Wang {Zhen Wang Dblphixghchyb}; Pei Luo {Pei Luo Dblpbfxhgfh}; Mark G. Karpovsky {Mark G. Karpovsky Dblpgcxbeed}
+Micro-architectural support for metadata coherence in multi-core dynamic information flow tracking | Juan Carlos Martínez Santos {Juan Carlos Martínez Santos Dblpbcxbfeg}; Yunsi Fei {Yunsi Fei Dblpghxfggh}
+Practical template-algebraic side channel attacks with extremely low data complexity | Yossef Oren {Yossef Oren Dblpgjxdj}; Ofir Weisse {Ofir Weisse Dblpbfaxheii}; Avishai Wool {Avishai Wool Dblpwxavishaiwool}
+Unraveling timewarp: what all the fuzz is about? | Sarani Bhattacharya {Sarani Bhattacharya Dblpbdaxdcdg}; Chester Rebeiro {Chester Rebeiro Dblpdhxebcj}; Debdeep Mukhopadhyay {Debdeep Mukhopadhyay Dblpifxdahj}
+Side-channel indistinguishability | Claude Carlet {Claude Carlet Dblpjhxgahe}; Sylvain Guilley {Sylvain Guilley Dblpigxcdjg}
+Innovative instructions and software model for isolated execution | Frank McKeen {Frank McKeen Dblpbfbxhfdd}; Ilya Alexandrovich {Ilya Alexandrovich Dblpbfbxhfbc}; Alex Berenzon {Alex Berenzon Dblpbfbxhfec}; Carlos V. Rozas {Carlos V. Rozas Dblpfaxjahj}; Hisham Shafi {Hisham Shafi Dblpbfbxhfba}; Vedvyas Shanbhogue {Vedvyas Shanbhogue Dblpbfbxhfcf}; Uday R. Savagaonkar {Uday R. Savagaonkar Dblpbfbxhfea}
+Using innovative instructions to create trustworthy software solutions | Matthew Hoekstra {Matthew Hoekstra Dblpgjxiebb}; Reshma Lal {Reshma Lal Dblphbxiebb}; Pradeep Pappachan {Pradeep Pappachan Dblpbfbxhfci}; Vinay Phegade {Vinay Phegade Dblpbdixbacb}; Juan del Cuvillo {Juan del Cuvillo Dblpadxcifi}

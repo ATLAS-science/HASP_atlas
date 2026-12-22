@@ -1,0 +1,22 @@
+# HASP 2026 (15th HASP), held with MICRO 2026
+# source: https://www.haspworkshop.org/2026/index.html (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Wenjie Xiong {Wenjie Xiong Dblpbhhxccfh} [organizer]; Yanan Guo {Yanan Guo Dblpbcaxfeigyc} [organizer]; Theodoros Trochatos {Theodoros Trochatos Dblpdbfxfbbf} [organizer]
+@session Programme | 
+@keynote Security is not everything: evaluating the evaluation of randomized cache performance | Yuval Yarom {Yuval Yarom Dblpjaxbajab}
+Unfenced: Atomic Guards Against Spectre: ISA-Level Lock-Free Mitigation for Multi-Core RISC-V Processors | Muhammad Awais; Maria Mushtaq {Maria Mushtaq Dblpcbjxgjfd}; Lirida A. B. Naviner {Lirida A. B. Naviner Dblpigxifdb}; Jawad Haj-Yahya {Jawad Haj-Yahya Dblpcbixbcch}; Florent Bruguier {Florent Bruguier Dblpdcxbadbd}
+Need for Thread: Using Thread Race Conditions for Timerless Side Channel Attacks and More | Timothy Lesch {Timothy Lesch Dblpcjixhgdb}; Dmitry Evtyushkin {Dmitry Evtyushkin Dblpbhxbabah}
+Event-Driven Side Channel Exploration Using Hardware Performance Counters | Timothy Lesch {Timothy Lesch Dblpcjixhgdb}; Philip Roberts; Dmitry Evtyushkin {Dmitry Evtyushkin Dblpbhxbabah}
+Power Side-Channel Attacks on Machine-Learning-based Quantum Error Correction Decoders | Anthony Etim {Anthony Etim Dblpdehxijbb}; Jakub Szefer {Jakub Szefer Dblpggxichh}
+Voltage Fault Injection Against On-Device Language Models | Anthony Etim {Anthony Etim Dblpdehxijbb}; Jakub Szefer {Jakub Szefer Dblpggxichh}
+Secure SD Cards: A Threat Model and Security Analysis | Xhani Marvin Saß {Xhani Marvin Saß Dblpdeaxeadi}; Jean-Pierre Seifert {Jean-Pierre Seifert Dblpjixbbh}
+@keynote The Unique Role of Industrial Research: Lessons from Rowhammer | Stefan Saroiu {Stefan Saroiu Dblpbhxdhic}
+Attestable Audit: Property-Based Attestation for Proprietary Workloads without Artifact Disclosure | Takuma Imamura {Takuma Imamura Dblpcdaxebag}
+zkDuel: Characterizing SumCheck Prover Kernels across GPU Programming Models | Samarth Narang {Samarth Narang Dblpdjjxfgbe}; Alhad Daftardar {Alhad Daftardar Dblpchdxcdic}; Brandon Reagen {Brandon Reagen Dblpbdfxicad}
+A Case for PIM in ZKP Acceleration | Neeraj Prabhu; Jarrett Minton {Jarrett Minton Dblpeabxhcee}; Pratik Soni {Pratik Soni Dblpbgixjehg}; Rajeev Balasubramonian {Rajeev Balasubramonian Dblpcaxgfbi}
+FactorEQ: A Materialization-Free Hardware Architecture for Equality Polynomial Generation in SumCheck | Jingren Wei {Jingren Wei Dblpdcjxcaic}; Radu Teodorescu {Radu Teodorescu Dblpaexdahe}
+OptiPrime: Optimizing Private Inference through Protocol–Hardware Co-design | Jiangrui Yu {Jiangrui Yu Dblpdjaxghic}; Ye Yu {Ye Yu Dblpdhxfecd}; Si Chen {Si Chen Dblpjdxfedj}; Chenqi Lin {Chenqi Lin Dblpdhixbhah}; Wenxuan Zeng {Wenxuan Zeng Dblpdcgxdhec}; Junfeng Fan {Junfeng Fan Dblpdgxcbfc}; Mingyu Gao {Mingyu Gao Dblpgbxhghc}; Meng Li {Meng Li Dblphaxbhcg}
+Helios: Melting Kernel Boundaries for GPU-Accelerated HE via Graph Rewriting and Microarchitecture-Aware Mapping | Yi Chen; Ziyu Tang {Ziyu Tang Dblpddhxccah}; Chao Yang; Guang Fan {Guang Fan Dblpegxcaebyb}; Mingzhe Zhang {Mingzhe Zhang Dblpbbixfeibyf}; Meng Li {Meng Li Dblphaxbhcgye}
+A Scalable and Secure Hardware Architecture for SLH-DSA | Luke Beckwith {Luke Beckwith Dblpcgixeifd}; Abubakr Abdulgadir {Abubakr Abdulgadir Dblpcbexajfa}; Rami Elkhatib {Rami Elkhatib Dblpceexijea}; Reza Azarderakhsh {Reza Azarderakhsh Dblpbexheei}
+Can FrodoKEM Run in a Millisecond? FPGA Says Yes! | Gökçe Düzyol {Gökçe Düzyol Dblpebbxffia}; Muhammed Said Gündogan {Muhammed Said Gündogan Dblpdicxhiih}; Atakan Arslan {Atakan Arslan Dblpgexjbed}

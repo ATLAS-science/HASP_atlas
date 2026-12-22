@@ -1,0 +1,14 @@
+# HASP 2019 (8th HASP), held with ISCA 2019
+# source: https://dblp.org/db/conf/isca/hasp2019.html; https://dblp.org/db/conf/isca/ (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Ruby B. Lee {Ruby B. Lee Dblpihxehag} [organizer]; Weidong Shi {Weidong Shi Dblpdfxhd} [organizer]; Jakub Szefer {Jakub Szefer Dblpggxichh} [organizer]
+@session Papers | 
+Detecting Non-Control-Flow Hijacking Attacks Using Contextual Execution Information | Gildo Torres {Gildo Torres Dblpbdjxdjca}; Zhiliu Yang {Zhiliu Yang Dblpcacxafcf}; Zander Blasingame {Zander Blasingame Dblpcfaxfhja}; James Bruska {James Bruska Dblpcfaxfhje}; Chen Liu {Chen Liu Dblpbaxcgdjyb}
+Cracking Randomized Coalescing Techniques with An Efficient Profiling-Based Side-Channel Attack to GPU | Xin Wang {Xin Wang Dblpbaxfgdayfg}; Wei Zhang {Wei Zhang Dblpzxweizhangc}
+CoWLight: Hardware Assisted Copy-on-Write Fault Handling for Secure Deduplication | Santhosh Kumar T {Santhosh Kumar T Dblpcfaxfhji}; Debadatta Mishra {Debadatta Mishra Dblpbeexejff}; Biswabandan Panda {Biswabandan Panda Dblpbbixijge}; Nayan Deshmukh {Nayan Deshmukh Dblpcfaxfhjb}
+Position Paper: Progressive Memory Safety for WebAssembly | Craig Disselkoen {Craig Disselkoen Dblpbjjxeiif}; John Renner {John Renner Dblpccfxeibj}; Conrad Watt {Conrad Watt Dblpbgfxciab}; Tal Garfinkel {Tal Garfinkel Dblpffxbedj}; Amit Levy {Amit Levy Dblpgixiiib}; Deian Stefan {Deian Stefan Dblpjbxgbbi}
+EA-PLRU: Enclave-Aware Cache Replacement | Atsuko Shimizu {Atsuko Shimizu Dblpcfaxfhjg}; Daniel Townley {Daniel Townley Dblpcfaxfhjh}; Mohit Joshi {Mohit Joshi Dblpcfaxfiab}; Dmitry Ponomarev {Dmitry Ponomarev Dblppxdmitryvponomarev}
+Scaling Intel® Software Guard Extensions Applications with Intel® SGX Card | Somnath Chakrabarti {Somnath Chakrabarti Dblphhxiaah}; Matthew Hoekstra {Matthew Hoekstra Dblpgjxiebb}; Dmitrii Kuvaiskii {Dmitrii Kuvaiskii Dblpbfgxddhf}; Mona Vij {Mona Vij Dblpehxjcfg}
+SecChisel Framework for Security Verification of Secure Processor Architectures | Shuwen Deng {Shuwen Deng Dblpbjhxbdfd}; Doguhan Gümüsoglu {Doguhan Gümüsoglu Dblpbjhxbfah}; Wenjie Xiong {Wenjie Xiong Dblpbhhxccfh}; Sercan Sari {Sercan Sari Dblpcehxajeg}; Y. Serhan Gener {Y. Serhan Gener Dblpbjhxbcdj}; Corine Lu {Corine Lu Dblpcfaxfiaa}; Onur Demir {Onur Demir Dblpcfxdcef}; Jakub Szefer {Jakub Szefer Dblpggxichh}
+Security Analysis of Processor Instruction Set Architecture for Enforcing Control-Flow Integrity | Vedvyas Shanbhogue {Vedvyas Shanbhogue Dblpbfbxhfcf}; Deepak Gupta {Deepak Gupta Dblpgfxchfb}; Ravi Sahita {Ravi Sahita Dblphaxefhb}

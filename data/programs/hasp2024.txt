@@ -1,0 +1,18 @@
+# HASP 2024 (13th HASP), held with MICRO 2024
+# source: https://www.haspworkshop.org/2024/; https://dblp.org/db/conf/hasp/ (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Wenjie Xiong {Wenjie Xiong Dblpbhhxccfh} [organizer]; Tianwei Zhang {Tianwei Zhang Dblphhxhjacye} [organizer]; Qinghao Hu {Qinghao Hu Dblpbgjxdeahye} [organizer]; Mulong Luo {Mulong Luo Dblpbggxeade} [organizer]; Ruby B. Lee {Ruby B. Lee Dblpihxehag} [organizer]; Weidong Shi {Weidong Shi Dblpdfxhd} [organizer]; Jakub Szefer {Jakub Szefer Dblpggxichh} [organizer]
+@session Programme | 
+@keynote Reinforcement Learning for Microarchitectural Security: Cache Timing Channel, Speculative Execution, and Defense | Mulong Luo {Mulong Luo Dblpbggxeade}
+@keynote From Confidential Computing to Zero Trust, Come Along for the (Bumpy?) Ride | Mengmei Ye {Mengmei Ye Dblpbjdxecjj}
+@keynote Lightening the Shadows: Metadata-Light Exploit Mitigation Based on Novel Cryptography and X86 | Michael LeMay {Michael LeMay Dblpibxbhi}
+@keynote The Secure Processor Paradox: When Security Metadata Worsens Microarchitecture Security | Fan Yao {Fan Yao Dblpbdjxhahfyb}
+@session Papers | 
+SoK Paper: Power Side-Channel Malware Detection | Alexander Cathis {Alexander Cathis Dblpdijxbbda}; Ge Li {Ge Li Dblpcexhbcyf}; Shijia Wei {Shijia Wei Dblpcedxfdic}; Michael Orshansky {Michael Orshansky Dblpdixdjjj}; Mohit Tiwari {Mohit Tiwari Dblpddxgf}; Andreas Gerstlauer {Andreas Gerstlauer Dblpjgxcjfb}
+Towards Effective Machine Learning Models for Ransomware Detection via Low-Level Hardware Information | Chutitep Woralert {Chutitep Woralert Dblpchjxcbhg}; Chen Liu {Chen Liu Dblpbaxcgdjyb}; Zander Blasingame {Zander Blasingame Dblpcfaxfhja}
+Position Paper: From Confidential Computing to Zero Trust, Come Along for the (Bumpy?) Ride | Mengmei Ye {Mengmei Ye Dblpbjdxecjj}; Sandhya Koteshwara {Sandhya Koteshwara Dblpbhixceag}; Derren Dunn {Derren Dunn Dblpdicxiehb}; Hubertus Franke {Hubertus Franke Dblpbhxdefd}; Chris Porter {Chris Porter Dblpefxjhie}; Tobin Feldman-Fitzthum {Tobin Feldman-Fitzthum Dblpddbxifae}; Angelo Ruocco {Angelo Ruocco Dblpcjdxfjad}; Daniele Buono {Daniele Buono Dblpjfxhjhf}; Cláudio Carvalho {Cláudio Carvalho Dblpabxfaec}
+SoK Paper: Security Concerns in Quantum Machine Learning as a Service | Satwik Kundu {Satwik Kundu Dblpdabxiaai}; Swaroop Ghosh {Swaroop Ghosh Dblpjbxcahc}
+TPU as Cryptographic Accelerator | Rabimba Karanjai {Rabimba Karanjai Dblpcidxffff}; Sangwon Shin {Sangwon Shin Dblpcfcxiicayc}; Wujie Xiong {Wujie Xiong Dblpdijxcabi}; Xinxin Fan {Xinxin Fan Dblpagxciii}; Lin Chen {Lin Chen Dblpbdxdehjyj}; Tianwei Zhang {Tianwei Zhang Dblphhxhjacye}; Taeweon Suh {Taeweon Suh Dblpgdxghh}; Weidong Shi {Weidong Shi Dblpdfxhd}; Veronika Kuchta {Veronika Kuchta Dblpbdhxfcdj}; Francesco Sica {Francesco Sica Dblpgaxefac}; Lei Xu {Lei Xu Dblpbjxdgaybc}
+Short Paper: Analysis of Vivado implementation strategies regarding side-channel leakage for FPGA-based AES implementations | Ali Asghar {Ali Asghar Dblpcjxihgbyb}; Andreas Becher {Andreas Becher Dblpbfdxagfa}; Daniel Ziener {Daniel Ziener Dblpiixdaag}
+Cryptographic Memory Tagging: Towards Stateless Integrity | Bharath Namboothiry {Bharath Namboothiry Dblpdfgxbbgd}; David Durham {David Durham Dblpeexgdhc}; Christoph Dobraunig {Christoph Dobraunig Dblpbcfxigda}; Michael LeMay {Michael LeMay Dblpibxbhi}

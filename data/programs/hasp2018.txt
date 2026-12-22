@@ -1,0 +1,16 @@
+# HASP 2018 (7th HASP), held with ISCA 2018
+# source: https://dblp.org/db/conf/isca/hasp2018.html; https://dblp.org/db/conf/isca/ (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Ruby B. Lee {Ruby B. Lee Dblpihxehag} [organizer]; Weidong Shi {Weidong Shi Dblpdfxhd} [organizer]; Jakub Szefer {Jakub Szefer Dblpggxichh} [organizer]
+@session Papers | 
+NIGHTs-WATCH: a cache-based side-channel intrusion detector using hardware performance counters | Maria Mushtaq {Maria Mushtaq Dblpcbjxgjfd}; Ayaz Akram {Ayaz Akram Dblpbjaxfbgb}; Muhammad Khurram Bhatti {Muhammad Khurram Bhatti Dblpjgxhjbe}; Maham Chaudhry {Maham Chaudhry Dblpcbjxjabb}; Vianney Lapotre {Vianney Lapotre Dblpbcfxceig}; Guy Gogniat {Guy Gogniat Dblpjgxhacj}
+Cache timing side-channel vulnerability checking with computation tree logic | Shuwen Deng {Shuwen Deng Dblpbjhxbdfd}; Wenjie Xiong {Wenjie Xiong Dblpbhhxccfh}; Jakub Szefer {Jakub Szefer Dblpggxichh}
+BASTION-SGX: bluetooth and architectural support for trusted I/O on SGX | Travis Peters {Travis Peters Dblpbfdxagah}; Reshma Lal {Reshma Lal Dblphbxiebb}; Srikanth Varadarajan {Srikanth Varadarajan Dblpcbjxijgi}; Pradeep Pappachan {Pradeep Pappachan Dblpbfbxhfci}; David Kotz {David Kotz Dblpkxdavidkotz}
+An MLP-aware leakage-free memory controller | Andrew Vuong {Andrew Vuong Dblpcbjxjahc}; Ali Shafiee {Ali Shafiee Dblpihxjgea}; Meysam Taassori {Meysam Taassori Dblpedxhgeg}; Rajeev Balasubramonian {Rajeev Balasubramonian Dblpcaxgfbi}
+Spectres, virtual ghosts, and hardware support | Xiaowan Dong {Xiaowan Dong Dblpbhaxdcdg}; Zhuojia Shen {Zhuojia Shen Dblpcbjxjahg}; John Criswell {John Criswell Dblpadxcbcc}; Alan L. Cox {Alan L. Cox Dblpcxalanlcox}; Sandhya Dwarkadas {Sandhya Dwarkadas Dblpgcxbecb}
+SMARTS: secure memory assurance of RISC-V trusted SoC | Ming Ming Wong {Ming Ming Wong Dblpabxiafj}; Jawad Haj-Yahya {Jawad Haj-Yahya Dblpcbixbcch}; Anupam Chattopadhyay {Anupam Chattopadhyay Dblpjjxefdf}
+Rapid detection of rowhammer attacks using dynamic skewed hash tree | Saru Vig {Saru Vig Dblpcadxfgaj}; Siew-Kei Lam {Siew-Kei Lam Dblphexbjah}; Sarani Bhattacharya {Sarani Bhattacharya Dblpbdaxdcdg}; Debdeep Mukhopadhyay {Debdeep Mukhopadhyay Dblpifxdahj}
+A case for exposing extra-architectural state in the ISA: position paper | Jason Lowe-Power {Jason Lowe-Power Dblpbdixebgg}; Venkatesh Akella {Venkatesh Akella Dblpaxvenkateshakella}; Matthew K. Farrens {Matthew K. Farrens Dblpebxeijj}; Samuel T. King {Samuel T. King Dblpfexfidd}; Christopher J. Nitta {Christopher J. Nitta Dblpacxgdjf}
+A comparison study of intel SGX and AMD memory encryption technology | Saeid Mofrad {Saeid Mofrad Dblpcbjxjaih}; Fengwei Zhang {Fengwei Zhang Dblpcaxbbcecyb}; Shiyong Lu {Shiyong Lu Dblplxshiyonglu}; Weidong Shi {Weidong Shi Dblphdxfcca}
+Fault injection attacks on emerging non-volatile memory and countermeasures | Mohammad Nasim Imtiaz Khan {Mohammad Nasim Imtiaz Khan Dblpbicxcceb}; Swaroop Ghosh {Swaroop Ghosh Dblpjbxcahc}

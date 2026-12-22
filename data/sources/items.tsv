@@ -1,0 +1,205 @@
+# One row per programme item of HASP. Read by tools/import_items.py.
+year	kind	title	people	source
+2012	session	Papers		https://doi.org/10.1109/MICROW.2012
+2012	paper	From Cryptography to Hardware: Analyzing Embedded Xilinx BRAM for Cryptographic Applications	Shivam Bhasin#94/7837;Sylvain Guilley#86/2396;Jean-Luc Danger#52/4689	https://dblp.org/db/conf/micro/
+2012	paper	Power analysis of hardware implementations protected with secret sharing	Guido Bertoni#b/GuidoBertoni;Joan Daemen#93/3962;Nicolas Debande#115/4389;Thanh-Ha Le#08/9812;Michaël Peeters#53/3039;Gilles Van Assche#09/5505	https://dblp.org/db/conf/micro/
+2012	paper	Hardware Prefetchers Leak: A Revisit of SVF for Cache-Timing Attacks	Sarani Bhattacharya#130/3236;Chester Rebeiro#37/4129;Debdeep Mukhopadhyay#85/3079	https://dblp.org/db/conf/micro/
+2012	paper	PHAP: Password based Hardware Authentication using PUFs	Raghavan Kumar#25/9979;Wayne P. Burleson#b/WaynePBurleson	https://dblp.org/db/conf/micro/
+2012	paper	Wavelet transform based pre-processing for side channel analysis	Nicolas Debande#115/4389;Youssef Souissi#05/8759;M. Abdelaziz Elaabid#17/8030;Sylvain Guilley#86/2396;Jean-Luc Danger#52/4689	https://dblp.org/db/conf/micro/
+2012	paper	An 8-bit AVR-Based Elliptic Curve Cryptographic RISC Processor for the Internet of Things	Erich Wenger#97/9050;Johann Großschädl#g/JGrossschadl	https://dblp.org/db/conf/micro/
+2012	paper	Security verification of hardware-enabled attestation protocols	Tianwei Zhang#77/7902-4;Jakub Szefer#66/8277;Ruby B. Lee#87/4706	https://dblp.org/db/conf/micro/
+2012	paper	Continuous Remote Mobile Identity Management Using Biometric Integrated Touch-Display	Tao Feng#12/4774-11;Ziyi Liu#09/3084-2;Bogdan Carbunar#20/4777;Dainis Boumber#118/8951;Weidong Shi#35/73	https://dblp.org/db/conf/micro/
+2013	session	Organizers		https://dblp.org/db/conf/isca/hasp2013.html
+2013	talk	Organizing committee	Ruby B. Lee [organizer]#87/4706;Weidong Shi [organizer]#35/73	https://dblp.org/db/conf/isca/hasp2013.html
+2013	session	Papers		https://dblp.org/db/conf/isca/hasp2013.html
+2013	paper	Red team vs. blue team hardware trojan analysis: detection of a hardware trojan on an actual ASIC	Michael Muehlberghuber#98/10330;Frank K. Gürkaynak#28/6272;Thomas Korak#57/11313;Philipp Dunst#151/7520;Michael Hutter#11/6164	https://dblp.org/db/conf/isca/
+2013	paper	Side channel vulnerability metrics: the promise and the pitfalls	Tianwei Zhang#77/7902-4;Fangfei Liu#151/7530;Si Chen#93/5439;Ruby B. Lee#87/4706	https://dblp.org/db/conf/isca/
+2013	paper	Security testing of a secure cache design	Fangfei Liu#151/7530;Ruby B. Lee#87/4706	https://dblp.org/db/conf/isca/
+2013	paper	Evaluation of delay PUFs on CMOS 65 nm technology: ASIC vs FPGA	Zouha Cherif#44/9861;Jean-Luc Danger#52/4689;Florent Lozach#135/7905;Yves Mathieu#64/1912;Lilian Bossuet#12/6779	https://dblp.org/db/conf/isca/
+2013	paper	Secure memories resistant to both random errors and fault injection attacks using nonlinear error correction codes	Shizun Ge#151/7536;Zhen Wang#78/6727-1;Pei Luo#15/7657;Mark G. Karpovsky#62/1443	https://dblp.org/db/conf/isca/
+2013	paper	Micro-architectural support for metadata coherence in multi-core dynamic information flow tracking	Juan Carlos Martínez Santos#12/1546;Yunsi Fei#67/5667	https://dblp.org/db/conf/isca/
+2013	paper	Practical template-algebraic side channel attacks with extremely low data complexity	Yossef Oren#69/39;Ofir Weisse#150/7488;Avishai Wool#w/AvishaiWool	https://dblp.org/db/conf/isca/
+2013	paper	Unraveling timewarp: what all the fuzz is about?	Sarani Bhattacharya#130/3236;Chester Rebeiro#37/4129;Debdeep Mukhopadhyay#85/3079	https://dblp.org/db/conf/isca/
+2013	paper	Side-channel indistinguishability	Claude Carlet#97/6074;Sylvain Guilley#86/2396	https://dblp.org/db/conf/isca/
+2013	paper	Innovative instructions and software model for isolated execution	Frank McKeen#151/7533;Ilya Alexandrovich#151/7512;Alex Berenzon#151/7542;Carlos V. Rozas#50/9079;Hisham Shafi#151/7510;Vedvyas Shanbhogue#151/7525;Uday R. Savagaonkar#151/7540	https://dblp.org/db/conf/isca/
+2013	paper	Using innovative instructions to create trustworthy software solutions	Matthew Hoekstra#69/8411;Reshma Lal#71/8411;Pradeep Pappachan#151/7528;Vinay Phegade#138/1021;Juan del Cuvillo#03/2858	https://dblp.org/db/conf/isca/
+2014	session	Organizers		https://dblp.org/db/conf/isca/hasp2014.html
+2014	talk	Organizing committee	Ruby B. Lee [organizer]#87/4706;Weidong Shi [organizer]#35/73	https://dblp.org/db/conf/isca/hasp2014.html
+2014	session	Papers		https://dblp.org/db/conf/isca/hasp2014.html
+2014	paper	An algorithm for detecting contention-based covert timing channels on shared hardware	Jie Chen#92/6289-20;Guru Venkataramani#62/4049	https://dblp.org/db/conf/isca/
+2014	paper	Constructing timing-based covert channels in mobile networks by adjusting CPU frequency	Mengchao Yue#151/7539;William H. Robinson#92/5058;Lanier A. Watkins#178/3575;Cherita L. Corbett#75/3472	https://dblp.org/db/conf/isca/
+2014	paper	Morpheus: benchmarking computational diversity in mobile malware	Mikhail Kazdagli#151/7523;Ling Huang#90/3799-1;Vijay Janapa Reddi#88/2610;Mohit Tiwari#33/65	https://dblp.org/db/conf/isca/
+2014	paper	The role of the fault model in DFA against AES	Claudio Ferretti#93/4711;Silvia Mella#138/7333;Filippo Melzani#47/8151	https://dblp.org/db/conf/isca/
+2014	paper	Seasoning effect based side channel attacks to AES implementation with phase change memory	Lei Xu#19/360-12;Weidong Shi#35/73;Nicholas DeSalvo#151/7522	https://dblp.org/db/conf/isca/
+2014	paper	Side channel analysis on an embedded hardware fingerprint biometric comparator & low cost countermeasures	Taoufik Chouta#123/8128;Tarik Graba#43/6324;Jean-Luc Danger#52/4689;Julien Bringer#63/1725;Maël Berthier#23/8688;Yves Bocktaels#123/8701;Mélanie Favre#115/7751;Hervé Chabanne#96/4528	https://dblp.org/db/conf/isca/
+2014	paper	Side-channel leakage and trace compression using normalized inter-class variance	Shivam Bhasin#94/7837;Jean-Luc Danger#52/4689;Sylvain Guilley#86/2396;Zakaria Najm#134/7426	https://dblp.org/db/conf/isca/
+2014	paper	PUMP: a programmable unit for metadata processing	Udit Dhawan#67/9978;Nikos Vasilakis#70/2619;Raphael Rubin#22/6471;Silviu Chiricescu#151/7527;Jonathan M. Smith#s/JonathanMSmith;Thomas F. Knight Jr.#55/1179;Benjamin C. Pierce#p/BenjaminCPierce;André DeHon#d/ADeHon	https://dblp.org/db/conf/isca/
+2014	paper	Towards fast hardware memory integrity checking with skewed Merkle trees	Jakub Szefer#66/8277;Sebastian Biedermann#50/10366	https://dblp.org/db/conf/isca/
+2014	paper	Scalable and efficient implementation of correlation power analysis using graphics processing units (GPUs)	Tushar Swamy#151/7513;Neel Shah#150/6365;Pei Luo#15/7657;Yunsi Fei#67/5667;David R. Kaeli#k/DavidRKaeli	https://dblp.org/db/conf/isca/
+2014	paper	Memory bandwidth reservation in the cloud to avoid information leakage in the memory controller	Akhila Gundu#151/7531;Gita Sreekumar#151/7511;Ali Shafiee#87/9640;Seth H. Pugsley#60/5498;Hardik B. Jain#271/3147;Rajeev Balasubramonian#20/6518;Mohit Tiwari#33/65	https://dblp.org/db/conf/isca/
+2015	session	Organizers		https://dblp.org/db/conf/isca/hasp2015.html
+2015	talk	Organizing committee	Ruby B. Lee [organizer]#87/4706;Weidong Shi [organizer]#35/73	https://dblp.org/db/conf/isca/hasp2015.html
+2015	session	Papers		https://dblp.org/db/conf/isca/hasp2015.html
+2015	paper	Side-channel analysis of MAC-Keccak hardware implementations	Pei Luo#15/7657;Yunsi Fei#67/5667;Xin Fang#05/1827-1;A. Adam Ding#50/3020;David R. Kaeli#k/DavidRKaeli;Miriam Leeser#l/MiriamLeeser	https://dblp.org/db/conf/isca/
+2015	paper	Support vector regression: exploiting machine learning techniques for leakage modeling	Dirmanto Jap#163/8627;Marc Stöttinger#66/7913;Shivam Bhasin#94/7837	https://dblp.org/db/conf/isca/
+2015	paper	Towards a practical solution to detect code reuse attacks on ARM mobile devices	Yongje Lee#72/6342;Ingoo Heo#22/11110;Dongil Hwang#163/8641;Kyungmin Kim#72/4634;Yunheung Paek#65/3751	https://dblp.org/db/conf/isca/
+2015	paper	Can randomized mapping secure instruction caches from side-channel attacks?	Fangfei Liu#151/7530;Hao Wu#72/4250;Ruby B. Lee#87/4706	https://dblp.org/db/conf/isca/
+2015	paper	Covert channels through branch predictors: a feasibility study	Dmitry Evtyushkin#17/10107;Dmitry V. Ponomarev#p/DmitryVPonomarev;Nael B. Abu-Ghazaleh#86/2654	https://dblp.org/db/conf/isca/
+2015	paper	Exploring the performance implications of memory safety primitives in many-core processors executing multi-threaded workloads	Masab Ahmad#149/4799;Syed Kamran Haider#156/0451;Farrukh Hijaz#86/10504;Marten van Dijk#32/1399;Omer Khan#10/5005	https://dblp.org/db/conf/isca/
+2015	paper	Exploiting small leakages in masks to turn a second-order attack into a first-order attack	Alexander DeTrano#163/8619;Sylvain Guilley#86/2396;Xiaofei Guo#54/10119;Naghmeh Karimi#67/471;Ramesh Karri#26/1589	https://dblp.org/db/conf/isca/
+2015	paper	Hardware overhead analysis of programmability in ARX crypto processing	Mohamed El-Hadedy#03/7947;Kevin Skadron#s/KevinSkadron	https://dblp.org/db/conf/isca/
+2015	paper	Predicting program phases and defending against side-channel attacks using hardware performance counters	Junaid Nomani#130/7729;Jakub Szefer#66/8277	https://dblp.org/db/conf/isca/
+2015	paper	Performance optimizations of integrity checking based on Merkle trees	Salaheddine Ouaarab#158/5938;Guillaume Duc#02/6991;Renaud Pacalet#28/748	https://dblp.org/db/conf/isca/
+2016	session	Organizers		https://dblp.org/db/conf/isca/hasp2016.html
+2016	talk	Organizing committee	Ruby B. Lee [organizer]#87/4706;Weidong Shi [organizer]#35/73;Jakub Szefer [organizer]#66/8277	https://dblp.org/db/conf/isca/hasp2016.html
+2016	session	Papers		https://dblp.org/db/conf/isca/hasp2016.html
+2016	paper	Using Scan Side Channel for Detecting IP Theft	Leonid Azriel#164/0858;Ran Ginosar#92/459;Shay Gueron#38/1135;Avi Mendelson#01/1397	https://dblp.org/db/conf/isca/
+2016	paper	Can Data-Only Exploits be Detected at Runtime Using Hardware Events?: A Case Study of the Heartbleed Vulnerability	Gildo Torres#139/3920;Chen Liu#10/2639-1	https://dblp.org/db/conf/isca/
+2016	paper	SoK: A Study of Using Hardware-assisted Isolated Execution Environments for Security	Fengwei Zhang#20/11242-1;Hongwei Zhang#27/5935-1	https://dblp.org/db/conf/isca/
+2016	paper	SIMD Instruction Set Extensions for Keccak with Applications to SHA-3, Keyak and Ketje	Hemendra K. Rawat#184/9828;Patrick Schaumont#39/1269	https://dblp.org/db/conf/isca/
+2016	paper	Architectural Supports to Protect OS Kernels from Code-Injection Attacks	Hyungon Moon#119/7680;Jinyong Lee#63/9607;Dongil Hwang#163/8641;Seonhwa Jung#184/9888;Jiwon Seo#27/229;Yunheung Paek#65/3751	https://dblp.org/db/conf/isca/
+2016	paper	A Formal Security Analysis of Even-Odd Sequential Prefetching in Profiled Cache-Timing Attacks	Sarani Bhattacharya#130/3236;Chester Rebeiro#37/4129;Debdeep Mukhopadhyay#85/3079	https://dblp.org/db/conf/isca/
+2016	paper	Template Attacks with Partial Profiles and Dirichlet Priors: Application to Timing Attacks	Eloi de Chérisey#184/9850;Sylvain Guilley#86/2396;Olivier Rioul#42/5673;Darshana Jayasinghe#143/7503	https://dblp.org/db/conf/isca/
+2016	paper	FAME: Fault-attack Aware Microprocessor Extensions for Hardware Fault Detection and Software Fault Response	Bilgiday Yuce#131/5132;Nahid Farhady Ghalaty#73/10032;Chinmay Deshpande#184/9851;Conor Patrick#184/9844;Leyla Nazhandali#56/838;Patrick Schaumont#39/1269	https://dblp.org/db/conf/isca/
+2016	paper	Implicit Sensor-based Authentication of Smartphone Users with Smartwatch	Wei-Han Lee#168/2469;Ruby B. Lee#87/4706	https://dblp.org/db/conf/isca/
+2016	paper	Intel® Software Guard Extensions (Intel® SGX) Support for Dynamic Memory Management Inside an Enclave	Frank McKeen#151/7533;Ilya Alexandrovich#151/7512;Ittai Anati#184/9852;Dror Caspi#165/2366;Simon Johnson#14/2;Rebekah Leslie-Hurd#165/2369;Carlos V. Rozas#50/9079	https://dblp.org/db/conf/isca/
+2016	paper	Intel® Software Guard Extensions (Intel® SGX) Software Support for Dynamic Memory Allocation inside an Enclave	Bin Cedric Xing#184/9861;Mark Shanahan#184/9841;Rebekah Leslie-Hurd#165/2369	https://dblp.org/db/conf/isca/
+2017	session	Organizers		https://dblp.org/db/conf/isca/hasp2017.html
+2017	talk	Organizing committee	Ruby B. Lee [organizer]#87/4706;Weidong Shi [organizer]#35/73;Jakub Szefer [organizer]#66/8277	https://dblp.org/db/conf/isca/hasp2017.html
+2017	session	Papers		https://dblp.org/db/conf/isca/hasp2017.html
+2017	paper	A Lightweight AES Implementation Against Bivariate First-Order DPA Attacks	Weize Yu#163/3682;Selçuk Köse#89/3319	https://dblp.org/db/conf/isca/
+2017	paper	Shakti-T: A RISC-V Processor with Light Weight Security Extensions	Arjun Menon#85/11088;Subadra Murugan#219/9090;Chester Rebeiro#37/4129;Neel Gala#141/0587;Kamakoti Veezhinathan#25/3336	https://dblp.org/db/conf/isca/
+2017	paper	Host-Based Dos Attacks and Defense in the Cloud	Tianwei Zhang#77/7902-4;Ruby B. Lee#87/4706	https://dblp.org/db/conf/isca/
+2017	paper	SeM: A CPU Architecture Extension for Secure Remote Computing	Ofir Shwartz#181/9161;Yitzhak Birk#45/6067	https://dblp.org/db/conf/isca/
+2017	paper	Lightweight Block Cipher Circuits for Automotive and IoT Sensor Devices	Santosh Ghosh#15/5063;Rafael Misoczki#31/7507;Li Zhao#97/4708-2;Manoj R. Sastry#05/3865	https://dblp.org/db/conf/isca/
+2017	paper	Position Paper: Challenges Towards Securing Hardware-assisted Execution Environments	Zhenyu Ning#47/8535;Fengwei Zhang#20/11242-1;Weisong Shi#s/WeisongShi;Weidong Shi#73/5220	https://dblp.org/db/conf/isca/
+2017	paper	Intel® Software Guard Extensions (Intel® SGX) Architecture for Oversubscription of Secure Memory in a Virtualized Environment	Somnath Chakrabarti#77/8007;Rebekah Leslie-Hurd#165/2369;Mona Vij#47/9256;Frank McKeen#151/7533;Carlos V. Rozas#50/9079;Dror Caspi#165/2366;Ilya Alexandrovich#151/7512;Ittai Anati#184/9852	https://dblp.org/db/conf/isca/
+2017	paper	HA2lloc: Hardware-Assisted Secure Allocator	Orlando Arias#163/3685;Dean Sullivan#144/4578;Yier Jin#34/756	https://dblp.org/db/conf/isca/
+2018	session	Organizers		https://dblp.org/db/conf/isca/hasp2018.html
+2018	talk	Organizing committee	Ruby B. Lee [organizer]#87/4706;Weidong Shi [organizer]#35/73;Jakub Szefer [organizer]#66/8277	https://dblp.org/db/conf/isca/hasp2018.html
+2018	session	Papers		https://dblp.org/db/conf/isca/hasp2018.html
+2018	paper	NIGHTs-WATCH: a cache-based side-channel intrusion detector using hardware performance counters	Maria Mushtaq#219/6953;Ayaz Akram#190/5161;Muhammad Khurram Bhatti#96/7914;Maham Chaudhry#219/9011;Vianney Lapotre#125/2486;Guy Gogniat#96/7029	https://dblp.org/db/conf/isca/
+2018	paper	Cache timing side-channel vulnerability checking with computation tree logic	Shuwen Deng#197/1353;Wenjie Xiong#177/2257;Jakub Szefer#66/8277	https://dblp.org/db/conf/isca/
+2018	paper	BASTION-SGX: bluetooth and architectural support for trusted I/O on SGX	Travis Peters#153/0607;Reshma Lal#71/8411;Srikanth Varadarajan#219/8968;Pradeep Pappachan#151/7528;David Kotz#k/DavidKotz	https://dblp.org/db/conf/isca/
+2018	paper	An MLP-aware leakage-free memory controller	Andrew Vuong#219/9072;Ali Shafiee#87/9640;Meysam Taassori#43/7646;Rajeev Balasubramonian#20/6518	https://dblp.org/db/conf/isca/
+2018	paper	Spectres, virtual ghosts, and hardware support	Xiaowan Dong#170/3236;Zhuojia Shen#219/9076;John Criswell#03/2122;Alan L. Cox#c/AlanLCox;Sandhya Dwarkadas#62/1421	https://dblp.org/db/conf/isca/
+2018	paper	SMARTS: secure memory assurance of RISC-V trusted SoC	Ming Ming Wong#01/8059;Jawad Haj-Yahya#218/1227;Anupam Chattopadhyay#99/4535	https://dblp.org/db/conf/isca/
+2018	paper	Rapid detection of rowhammer attacks using dynamic skewed hash tree	Saru Vig#203/5609;Siew-Kei Lam#74/1907;Sarani Bhattacharya#130/3236;Debdeep Mukhopadhyay#85/3079	https://dblp.org/db/conf/isca/
+2018	paper	A case for exposing extra-architectural state in the ISA: position paper	Jason Lowe-Power#138/4166;Venkatesh Akella#a/VenkateshAkella;Matthew K. Farrens#41/4899;Samuel T. King#54/5833;Christopher J. Nitta#02/6395	https://dblp.org/db/conf/isca/
+2018	paper	A comparison study of intel SGX and AMD memory encryption technology	Saeid Mofrad#219/9087;Fengwei Zhang#20/11242-1;Shiyong Lu#l/ShiyongLu;Weidong Shi#73/5220	https://dblp.org/db/conf/isca/
+2018	paper	Fault injection attacks on emerging non-volatile memory and countermeasures	Mohammad Nasim Imtiaz Khan#182/2241;Swaroop Ghosh#91/2072	https://dblp.org/db/conf/isca/
+2019	session	Organizers		https://dblp.org/db/conf/isca/hasp2019.html
+2019	talk	Organizing committee	Ruby B. Lee [organizer]#87/4706;Weidong Shi [organizer]#35/73;Jakub Szefer [organizer]#66/8277	https://dblp.org/db/conf/isca/hasp2019.html
+2019	session	Papers		https://dblp.org/db/conf/isca/hasp2019.html
+2019	paper	Detecting Non-Control-Flow Hijacking Attacks Using Contextual Execution Information	Gildo Torres#139/3920;Zhiliu Yang#202/0525;Zander Blasingame#250/5790;James Bruska#250/5794;Chen Liu#10/2639-1	https://dblp.org/db/conf/isca/
+2019	paper	Cracking Randomized Coalescing Techniques with An Efficient Profiling-Based Side-Channel Attack to GPU	Xin Wang#10/5630-56;Wei Zhang#z/WeiZhang2	https://dblp.org/db/conf/isca/
+2019	paper	CoWLight: Hardware Assisted Copy-on-Write Fault Handling for Secure Deduplication	Santhosh Kumar T#250/5798;Debadatta Mishra#144/4955;Biswabandan Panda#118/8964;Nayan Deshmukh#250/5791	https://dblp.org/db/conf/isca/
+2019	paper	Position Paper: Progressive Memory Safety for WebAssembly	Craig Disselkoen#199/4885;John Renner#225/4819;Conrad Watt#165/2801;Tal Garfinkel#55/1439;Amit Levy#68/8881;Deian Stefan#91/6118	https://dblp.org/db/conf/isca/
+2019	paper	EA-PLRU: Enclave-Aware Cache Replacement	Atsuko Shimizu#250/5796;Daniel Townley#250/5797;Mohit Joshi#250/5801;Dmitry Ponomarev#p/DmitryVPonomarev	https://dblp.org/db/conf/isca/
+2019	paper	Scaling Intel® Software Guard Extensions Applications with Intel® SGX Card	Somnath Chakrabarti#77/8007;Matthew Hoekstra#69/8411;Dmitrii Kuvaiskii#156/3375;Mona Vij#47/9256	https://dblp.org/db/conf/isca/
+2019	paper	SecChisel Framework for Security Verification of Secure Processor Architectures	Shuwen Deng#197/1353;Doguhan Gümüsoglu#197/1507;Wenjie Xiong#177/2257;Sercan Sari#247/0946;Y. Serhan Gener#197/1239;Corine Lu#250/5800;Onur Demir#25/3245;Jakub Szefer#66/8277	https://dblp.org/db/conf/isca/
+2019	paper	Security Analysis of Processor Instruction Set Architecture for Enforcing Control-Flow Integrity	Vedvyas Shanbhogue#151/7525;Deepak Gupta#65/2751;Ravi Sahita#70/4571	https://dblp.org/db/conf/isca/
+2020	session	Organizers		https://dblp.org/db/conf/micro/hasp2020.html
+2020	talk	Organizing committee	Jakub Szefer [organizer]#66/8277;Weidong Shi [organizer]#35/73;Ruby B. Lee [organizer]#87/4706	https://dblp.org/db/conf/micro/hasp2020.html
+2020	session	Papers		https://dblp.org/db/conf/micro/hasp2020.html
+2020	paper	Implementing the Draft RISC-V Scalar Cryptography Extensions	Ben Marshall#220/1172;Daniel Page#p/DanPage;Thinh Hung Pham#227/2189	https://dblp.org/db/conf/micro/
+2020	paper	Analysis and Hardware Optimization of Lattice Post-Quantum Cryptography Workloads	Sandhya Koteshwara#178/2406;Manoj Kumar#58/1076-6;Pratap Pattnaik#47/6258	https://dblp.org/db/conf/micro/
+2020	paper	Uncovering Hidden Instructions in Armv8-A Implementations	Fredrik Strupe#304/5645;Rakesh Kumar#98/4371-3	https://dblp.org/db/conf/micro/
+2020	paper	Applying the Principle of Least Privilege to System Management Interrupt Handlers with the Intel SMI Transfer Monitor	Brian Delgado#140/2365;Tejaswini Vibhute#247/7356;Karen L. Karavanic#57/1941	https://dblp.org/db/conf/micro/
+2020	paper	FPGA Bitstream Modification with Interconnect in Mind	Michail Moraitis#256/9228;Elena Dubrova#84/5856	https://dblp.org/db/conf/micro/
+2020	paper	Position Paper: Consider Hardware-enhanced Defenses for Rootkit Attacks	Guangyuan Hu#135/1450;Tianwei Zhang#77/7902-4;Ruby B. Lee#87/4706	https://dblp.org/db/conf/micro/
+2020	paper	Position Paper: Defending Direct Memory Access with CHERI Capabilities	A. Theodore Markettos#20/4458;John Baldwin#74/3740;Ruslan Bukin#304/6337;Peter G. Neumann#n/PeterGNeumann;Simon W. Moore#m/SimonWMoore;Robert N. M. Watson#70/2118	https://dblp.org/db/conf/micro/
+2020	paper	SoK: Opportunities for Software-Hardware-Security Codesign for Next Generation Secure Computing	Deeksha Dangwal#206/9068;Meghan Cowan#202/1675;Armin Alaghi#33/198;Vincent T. Lee#76/11027;Brandon Reagen#135/8203;Caroline Trippel#162/9999	https://dblp.org/db/conf/micro/
+2021	session	Organizers		https://www.haspworkshop.org/2021/
+2021	talk	Organizing committee	Ruby B. Lee [organizer]#87/4706;Weidong Shi [organizer]#35/73;Jakub Szefer [organizer]#66/8277	https://www.haspworkshop.org/2021/
+2021	session	Programme		https://www.haspworkshop.org/2021/
+2021	invited	Arm Confidential Compute Architecture - Enhancing Security on Armv9-A	Mark Knight#275/5098;Gareth Stockwell#330/8162	https://www.haspworkshop.org/2021/
+2021	session	Papers		https://www.haspworkshop.org/2021/
+2021	paper	SPARSE: Spatially Aware LFI Resilient State Machine Encoding	Muhtadi Choudhury#261/4817;Shahin Tajik#139/7378;Domenic Forte#02/8217	https://dblp.org/db/conf/micro/
+2021	paper	Practical and Scalable Security Verification of Secure Architectures	Tianwei Zhang#77/7902-4;Jakub Szefer#66/8277;Ruby B. Lee#87/4706	https://dblp.org/db/conf/micro/
+2021	paper	A Novel Memory Management for RISC-V Enclaves	Haonan Li#322/6789;Weijie Huang#57/10219-1;Mingde Ren#322/6483;Hongyi Lu#64/6723;Zhenyu Ning#47/8535;Heming Cui#59/5565;Fengwei Zhang#20/11242-1	https://dblp.org/db/conf/micro/
+2021	paper	Towards Trusted IoT Sensing Systems: Implementing PUF as Secure Key Generator for Root of Trust and Message Authentication Code	Kota Yoshida#173/7546;Kuniyasu Suzaki#22/2784;Takeshi Fujino#73/6457	https://dblp.org/db/conf/micro/
+2021	paper	Lessons Learned from Blockchain Applications of Trusted Execution Environments and Implications for Future Research	Rabimba Karanjai#283/5555;Weidong Shi#35/73;Lei Xu#19/360-12;Lin Chen#13/3479-9;Fengwei Zhang#20/11242;Zhimin Gao#146/2661	https://dblp.org/db/conf/micro/
+2021	paper	Short Paper: A Quantum Circuit Obfuscation Methodology for Security and Privacy	Aakarshitha Suresh#290/1493;Abdullah Ash-Saki#234/1490;Mahababul Alam#322/6536;Rasit Onur Topaloglu#75/6468;Swaroop Ghosh#91/2072	https://dblp.org/db/conf/micro/
+2021	paper	Short Paper: Device- and Locality-Specific Fingerprinting of Shared NISQ Quantum Computers	Allen Mi#314/6588;Shuwen Deng#197/1353;Jakub Szefer#66/8277	https://dblp.org/db/conf/micro/
+2021	paper	InTrust-IoT: Intelligent Ecosystem based on Power Profiling of Trusted device(s) in IoT for Hardware Trojan Detection	Hawzhin Mohammed#194/6957;Faiq Khalid#145/5424;Paul Sawyer#76/6590;Gabriella Cataloni#322/7164;Syed Rafay Hasan#69/1219	https://dblp.org/db/conf/micro/
+2022	session	Organizers		https://www.haspworkshop.org/2022/
+2022	talk	Organizing committee	Ruby B. Lee [organizer]#87/4706;Weidong Shi [organizer]#35/73;Jakub Szefer [organizer]#66/8277;Tianwei Zhang [organizer]#77/7902-4	https://www.haspworkshop.org/2022/
+2022	session	Papers		https://www.haspworkshop.org/2022/
+2022	paper	ALARM: Active LeArning of Rowhammer Mitigations	Amir Naseredini#307/3069;Martin Berger#58/204;Matteo Sammartino#120/2179;Shale Xiong#198/4022	https://dblp.org/db/conf/hasp/
+2022	paper	Side-Channel Analysis and Countermeasure Design for Implementation of Curve448 on Cortex-M4	Mojtaba Bisheh-Niasar#270/7335;Mila Anastasova#263/6716;Abubakr Abdulgadir#214/0950;Hwajeong Seo#121/4554;Reza Azarderakhsh#14/7448	https://dblp.org/db/conf/hasp/
+2022	paper	SFP: Providing System Call Flow Protection against Software and Fault Attacks	Robert Schilling#153/6192;Pascal Nasahl#227/3493;Martin Unterguggenberger#326/0603;Stefan Mangard#91/4831	https://dblp.org/db/conf/hasp/
+2022	paper	Clueless: A Tool Characterising Values Leaking as Addresses	Xiaoyue Chen#39/8352-11;Pavlos Aimoniotis#287/4417;Stefanos Kaxiras#k/StefanosKaxiras	https://dblp.org/db/conf/hasp/
+2022	paper	SoK: How Not to Architect Your Next-Generation TEE Malware?	Kubilay Ahmet Küçük#192/8710;Steve Moyle#41/987;Andrew Martin#82/6684;Alexandru Mereacre#20/2597;Nicholas Allott#331/2398	https://dblp.org/db/conf/hasp/
+2022	paper	Robust and Secure Hybrid Quantum-Classical Computation on Untrusted Cloud-Based Quantum Hardware	Suryansh Upadhyay#321/5664;Swaroop Ghosh#91/2072	https://dblp.org/db/conf/hasp/
+2022	paper	Short Paper: Static and Microarchitectural ML-Based Approaches For Detecting Spectre Vulnerabilities and Attacks	Chidera Biringa#289/7378;Gaspard Baye#308/1687;Gökhan Kul#145/7676	https://dblp.org/db/conf/hasp/
+2023	session	Organizers		https://www.haspworkshop.org/2023/
+2023	talk	Organizing committee	Wenjie Xiong [organizer]#177/2257;Tianwei Zhang [organizer]#77/7902-4;Ruby B. Lee [organizer]#87/4706;Weidong Shi [organizer]#35/73;Jakub Szefer [organizer]#66/8277	https://www.haspworkshop.org/2023/
+2023	session	Programme		https://www.haspworkshop.org/2023/
+2023	keynote	Secure Hardware for Machine Learning, Machine Learning for Hardware Security	G. Edward Suh#09/5657	https://www.haspworkshop.org/2023/
+2023	keynote	Hardware Security of Quantum Computers	Jakub Szefer#66/8277	https://www.haspworkshop.org/2023/
+2023	session	Papers		https://www.haspworkshop.org/2023/
+2023	paper	SEIF: Augmented Symbolic Execution for Information Flow in Hardware Designs	Kaki Ryan#344/5738;Matthew Gregoire#321/4200;Cynthia Sturton#54/7563	https://dblp.org/db/conf/hasp/
+2023	paper	EntryBleed: A Universal KASLR Bypass against KPTI on Linux	William Liu#37/6867;Joseph Ravichandran#262/6450;Mengjia Yan#137/0590	https://dblp.org/db/conf/hasp/
+2023	paper	Triton: Software-Defined Threat Model for Secure Multi-Tenant ML Inference Accelerators	Sarbartha Banerjee#224/8745	https://dblp.org/db/conf/hasp/
+2023	paper	Automated Security Analysis for Real-World IoT Devices	Lélio Brun#201/4806;Ichiro Hasuo#26/4542;Yasushi Ono#180/7387;Taro Sekiyama#155/8127	https://dblp.org/db/conf/hasp/
+2023	paper	DINAR: Enabling Distribution Agnostic Noise Injection in Machine Learning Hardware	Karthik Ganesan#83/6972-2;Viktor Karyofyllis#359/5514;Julianne Attai#359/5569;Ahmed Hamoda#359/5557;Natalie Enright Jerger#61/5482	https://dblp.org/db/conf/hasp/
+2023	paper	DeMiST: Detection and Mitigation of Stealthy Analog Hardware Trojans	Enahoro Oriero#185/6943;Faiq Khalid#145/5424;Syed Rafay Hasan#69/1219	https://dblp.org/db/conf/hasp/
+2023	paper	Data Processing Unit's Entry into Confidential Computing	Reshma Lal#71/8411;James B. Anderson#131/7598;Andrew Jackson#27/3387-5	https://dblp.org/db/conf/hasp/
+2023	paper	SoK: Fault Injection Attacks on Cryptosystems	Tinghung Chiu#359/5571;Wenjie Xiong#177/2257	https://dblp.org/db/conf/hasp/
+2023	paper	Towards a Formally Verified Security Monitor for VM-based Confidential Computing	Wojciech Ozga#234/0282	https://dblp.org/db/conf/hasp/
+2023	paper	SoK: A First Order Survey of Quantum Supply Dynamics and Threat Landscapes	Subrata Das#64/2767	https://dblp.org/db/conf/hasp/
+2023	paper	A gem5 based Platform for Micro-Architectural Security Analysis	Quentin Forcioli#305/5287;Jean-Luc Danger#52/4689;Sumanta Chaudhuri#26/6969	https://dblp.org/db/conf/hasp/
+2024	session	Organizers		https://www.haspworkshop.org/2024/
+2024	talk	Organizing committee	Wenjie Xiong [organizer]#177/2257;Tianwei Zhang [organizer]#77/7902-4;Qinghao Hu [organizer]#169/3407-4;Mulong Luo [organizer]#166/4034;Ruby B. Lee [organizer]#87/4706;Weidong Shi [organizer]#35/73;Jakub Szefer [organizer]#66/8277	https://www.haspworkshop.org/2024/
+2024	session	Programme		https://www.haspworkshop.org/2024/
+2024	keynote	Reinforcement Learning for Microarchitectural Security: Cache Timing Channel, Speculative Execution, and Defense	Mulong Luo#166/4034	https://www.haspworkshop.org/2024/
+2024	keynote	From Confidential Computing to Zero Trust, Come Along for the (Bumpy?) Ride	Mengmei Ye#193/4299	https://www.haspworkshop.org/2024/
+2024	keynote	Lightening the Shadows: Metadata-Light Exploit Mitigation Based on Novel Cryptography and X86	Michael LeMay#81/178	https://www.haspworkshop.org/2024/
+2024	keynote	The Secure Processor Paradox: When Security Metadata Worsens Microarchitecture Security	Fan Yao#139/7075-1	https://www.haspworkshop.org/2024/
+2024	session	Papers		https://www.haspworkshop.org/2024/
+2024	paper	SoK Paper: Power Side-Channel Malware Detection	Alexander Cathis#389/1130;Ge Li#24/712-5;Shijia Wei#243/5382;Michael Orshansky#38/3999;Mohit Tiwari#33/65;Andreas Gerstlauer#96/2951	https://dblp.org/db/conf/hasp/
+2024	paper	Towards Effective Machine Learning Models for Ransomware Detection via Low-Level Hardware Information	Chutitep Woralert#279/2176;Chen Liu#10/2639-1;Zander Blasingame#250/5790	https://dblp.org/db/conf/hasp/
+2024	paper	Position Paper: From Confidential Computing to Zero Trust, Come Along for the (Bumpy?) Ride	Mengmei Ye#193/4299;Sandhya Koteshwara#178/2406;Derren Dunn#382/8471;Hubertus Franke#17/3453;Chris Porter#45/9784;Tobin Feldman-Fitzthum#331/8504;Angelo Ruocco#293/5903;Daniele Buono#95/7975;Cláudio Carvalho#01/5042	https://dblp.org/db/conf/hasp/
+2024	paper	SoK Paper: Security Concerns in Quantum Machine Learning as a Service	Satwik Kundu#301/8008;Swaroop Ghosh#91/2072	https://dblp.org/db/conf/hasp/
+2024	paper	TPU as Cryptographic Accelerator	Rabimba Karanjai#283/5555;Sangwon Shin#252/8820-2;Wujie Xiong#389/2018;Xinxin Fan#06/2888;Lin Chen#13/3479-9;Tianwei Zhang#77/7902-4;Taeweon Suh#63/677;Weidong Shi#35/73;Veronika Kuchta#137/5239;Francesco Sica#60/4502;Lei Xu#19/360-12	https://dblp.org/db/conf/hasp/
+2024	paper	Short Paper: Analysis of Vivado implementation strategies regarding side-channel leakage for FPGA-based AES implementations	Ali Asghar#29/8761-1;Andreas Becher#153/0650;Daniel Ziener#88/3006	https://dblp.org/db/conf/hasp/
+2024	paper	Cryptographic Memory Tagging: Towards Stateless Integrity	Bharath Namboothiry#356/1163;David Durham#44/6372;Christoph Dobraunig#125/8630;Michael LeMay#81/178	https://dblp.org/db/conf/hasp/
+2025	session	Organizers		https://www.haspworkshop.org/2025/
+2025	talk	Organizing committee	Wenjie Xiong [organizer]#177/2257;Tianwei Zhang [organizer]#77/7902-4;Shuwen Deng [organizer]#197/1353;Ruby B. Lee [organizer]#87/4706;Weidong Shi [organizer]#35/73;Jakub Szefer [organizer]#66/8277	https://www.haspworkshop.org/2025/
+2025	session	Programme		https://www.haspworkshop.org/2025/
+2025	keynote	The Haunted Interconnect: The Scary World of Shared Interconnection Networks	John Kim#39/6945-1	https://www.haspworkshop.org/2025/
+2025	keynote	Ant's Journey in Confidential Computing: From Technology Innovation to Real-world Applications	Shoumeng Yan#08/6611	https://www.haspworkshop.org/2025/
+2025	keynote	Path to the Siloso Processor: Our Recent Side-Channel Developments, and Thoughts on How to Build a Shared Security Research Platform	Trevor E. Carlson#37/10441	https://www.haspworkshop.org/2025/
+2025	session	Papers		https://www.haspworkshop.org/2025/
+2025	paper	CRAFT: Characterizing and Root-Causing Fault Injection Threats at Pre-Silicon	Arsalan Ali Malik#374/6004;Harshvadan Mihir#401/7946;Aydin Aysu#39/9049	https://dblp.org/db/conf/hasp/
+2025	paper	A Close Look at RMP Entry Caching and Its Security Implications in SEV-SNP	Alexis Bagia#356/1386;Vincent Quentin Ulitzsch#313/8127;Daniël Trujillo#331/2106;Mengyuan Li#157/4437-4;Mengjia Yan#137/0590;Jean-Pierre Seifert#98/117	https://dblp.org/db/conf/hasp/
+2025	paper	MTU: The Multifunction Tree Unit for Accelerating Zero-Knowledge Proofs	Jianqiao Mo#260/4034;Alhad Daftardar#273/2382;Joey Ah-kiow#367/7007;Kaiyue Guo#348/5066;Benedikt Bünz#161/0070;Siddharth Garg#94/3807;Brandon Reagen#135/8203	https://dblp.org/db/conf/hasp/
+2025	paper	MAGNET: Memory Tagging with Efficient Tag Prediction	Pratyush Makkar#427/3460;Hossam ElAtali#318/9454;Adam Caulfield#322/1174;N. Asokan#39/2508	https://dblp.org/db/conf/hasp/
+2025	paper	SquareLoop: Explore Optimal Authentication Block Strategy for ML	Jan Strzeszynski#427/3768;Jianming Tong#274/0521;Kyungmi Lee#73/3701;Nathan Xiong#318/1936;Angshuman Parashar#11/5956;Joel S. Emer#73/2231;Tushar Krishna#50/2421;Mengjia Yan#137/0590	https://dblp.org/db/conf/hasp/
+2025	paper	AccNimbus: Scalable Proofs of Data Possession for Cloud Storage	Collin MacDonald#403/4841;Pankaj Niroula#403/6233;Aashutosh Poudel#403/3497;Stephen Herwig#205/2182	https://dblp.org/db/conf/hasp/
+2025	paper	Feasibility of Scalable Performance Counter Malware Detection Framework Using LightGBM	Chutitep Woralert#279/2176;Chen Liu#10/2639-1;Zander Blasingame#250/5790	https://dblp.org/db/conf/hasp/
+2025	paper	PathGuard: Path-Aware Syscall Filtering for IoT Embedded Systems	Sanggu Lee#268/1217;Jihong Kim#74/2683	https://dblp.org/db/conf/hasp/
+2025	paper	Enabling Gem5 for Side-Channel Power Attack Simulation of Cryptographic Algorithms	Christian Appold#61/8263;Yong Hu#49/2905;Ernesto Cristopher Villegas Castillo#157/0868;Hans-Martin Bluethgen#37/5718;Tim Leinmüller#54/4411	https://dblp.org/db/conf/hasp/
+2025	paper	SRAM-based PUF Implementation and Bias Patterns on AMD Xilinx UltraScale+ FPGAs	Clemens Fritzsch#208/7095;Wakiya Schulz#420/2869;Tobias Rosenkranz#93/8055;Pascal Ahr#420/2669;Antonio Saavedra#188/5399;Lars Renkes#385/5541;Christoph Lipps#214/5409;Jörn Hoffmann#94/8485	https://dblp.org/db/conf/hasp/
+2025	paper	WeightSentry: Real-Time Bit-Flip Protection for Deep Neural Networks on GPUs	Mahmoud Abumandour#427/3404;Srinija Ramichetty#427/3487;Guru Venkataramani#62/4049;Alaa R. Alameldeen#77/5087	https://dblp.org/db/conf/hasp/
+2025	paper	Securing HHL Quantum Algorithm against Quantum Computer Attacks	Yizhuo Tan#390/0832;Hrvoje Kukina#383/1638;Jakub Szefer#66/8277	https://dblp.org/db/conf/hasp/
+2026	session	Organizers		https://www.haspworkshop.org/2026/index.html
+2026	talk	Organizing committee	Wenjie Xiong [organizer]#177/2257;Yanan Guo [organizer]#120/5486-2;Theodoros Trochatos [organizer]#315/5115	https://www.haspworkshop.org/2026/index.html
+2026	session	Programme		https://www.haspworkshop.org/2026/index.html
+2026	keynote	Security is not everything: evaluating the evaluation of randomized cache performance	Yuval Yarom#90/10901	https://www.haspworkshop.org/2026/index.html
+2026	paper	Unfenced: Atomic Guards Against Spectre: ISA-Level Lock-Free Mitigation for Multi-Core RISC-V Processors	Muhammad Awais#;Maria Mushtaq#219/6953;Lirida A. B. Naviner#86/8531;Jawad Haj-Yahya#218/1227;Florent Bruguier#32/10313	https://www.haspworkshop.org/2026/index.html
+2026	paper	Need for Thread: Using Thread Race Conditions for Timerless Side Channel Attacks and More	Timothy Lesch#298/7631;Dmitry Evtyushkin#17/10107	https://www.haspworkshop.org/2026/index.html
+2026	paper	Event-Driven Side Channel Exploration Using Hardware Performance Counters	Timothy Lesch#298/7631;Philip Roberts#;Dmitry Evtyushkin#17/10107	https://www.haspworkshop.org/2026/index.html
+2026	paper	Power Side-Channel Attacks on Machine-Learning-based Quantum Error Correction Decoders	Anthony Etim#347/8911;Jakub Szefer#66/8277	https://www.haspworkshop.org/2026/index.html
+2026	paper	Voltage Fault Injection Against On-Device Language Models	Anthony Etim#347/8911;Jakub Szefer#66/8277	https://www.haspworkshop.org/2026/index.html
+2026	paper	Secure SD Cards: A Threat Model and Security Analysis	Xhani Marvin Saß#340/4038;Jean-Pierre Seifert#98/117	https://www.haspworkshop.org/2026/index.html
+2026	keynote	The Unique Role of Industrial Research: Lessons from Rowhammer	Stefan Saroiu#17/3782	https://www.haspworkshop.org/2026/index.html
+2026	paper	Attestable Audit: Property-Based Attestation for Proprietary Workloads without Artifact Disclosure	Takuma Imamura#230/4106	https://www.haspworkshop.org/2026/index.html
+2026	paper	zkDuel: Characterizing SumCheck Prover Kernels across GPU Programming Models	Samarth Narang#399/5614;Alhad Daftardar#273/2382;Brandon Reagen#135/8203	https://www.haspworkshop.org/2026/index.html
+2026	paper	A Case for PIM in ZKP Acceleration	Neeraj Prabhu#;Jarrett Minton#401/7244;Pratik Soni#168/9476;Rajeev Balasubramonian#20/6518	https://www.haspworkshop.org/2026/index.html
+2026	paper	FactorEQ: A Materialization-Free Hardware Architecture for Equality Polynomial Generation in SumCheck	Jingren Wei#329/2082;Radu Teodorescu#04/3074	https://www.haspworkshop.org/2026/index.html
+2026	paper	OptiPrime: Optimizing Private Inference through Protocol–Hardware Co-design	Jiangrui Yu#390/6782;Ye Yu#37/5423;Si Chen#93/5439;Chenqi Lin#378/1707;Wenxuan Zeng#326/3742;Junfeng Fan#36/2152;Mingyu Gao#61/7672;Meng Li#70/1726	https://www.haspworkshop.org/2026/index.html
+2026	paper	Helios: Melting Kernel Boundaries for GPU-Accelerated HE via Graph Rewriting and Microarchitecture-Aware Mapping	Yi Chen#;Ziyu Tang#337/2207;Chao Yang#;Guang Fan#46/2041-1;Mingzhe Zhang#118/5481-5;Meng Li#70/1726-4	https://www.haspworkshop.org/2026/index.html
+2026	paper	A Scalable and Secure Hardware Architecture for SLH-DSA	Luke Beckwith#268/4853;Abubakr Abdulgadir#214/0950;Rami Elkhatib#244/8940;Reza Azarderakhsh#14/7448	https://www.haspworkshop.org/2026/index.html
+2026	paper	Can FrodoKEM Run in a Millisecond? FPGA Says Yes!	Gökçe Düzyol#411/5580;Muhammed Said Gündogan#382/7887;Atakan Arslan#64/9143	https://www.haspworkshop.org/2026/index.html
